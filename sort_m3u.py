@@ -142,6 +142,10 @@ def main():
 
     channels = parse_m3u(content)
 
+    if not channels:
+        print("[警告] 输入中没有可解析的频道，跳过写文件以保留原有输出。")
+        return
+
     # 去重
     seen = {}
     unique_channels = []
@@ -182,7 +186,7 @@ def main():
             f.write(new_extinf + "\n")
             f.write(url + "\n\n")
 
-    print(f"✅ 处理完成！")
+    print("处理完成！")
     print(f" 输入频道数：{len(channels)}")
     print(f" 去重后频道数：{len(unique_channels)}")
     print(f" 央视 CCTV 频道数：{len(cctv_channels)}")

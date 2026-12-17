@@ -144,11 +144,9 @@ def get_content(pid):
          "value": client_id, "not_None": 1, "schema": {"type": "string"}, "param_id": "clientid_new"}
     ]
 
-    if pid not in ["641886683", "641886773"]:
-        header_parameter.append({
-            "description": "", "field_type": "string", "is_checked": 1, "key": "appCode",
-            "value": "miguvideo_default_android", "not_None": 1, "schema": {"type": "string"}, "param_id": "appcode_new"
-        })
+    # 不要传 appCode=miguvideo_default_android：咪咕现在会对该值返回
+    # 401 BLACK_APP_OR_TERMINAL（“请更新至最新版本”），body 为 None，
+    # 导致除 CCTV5 两个特例外的所有频道都拿不到播放地址。
 
     query_parameter = []
     for idx, p in enumerate(params_list):
@@ -262,7 +260,13 @@ def get_content(pid):
         resp = requests.post(proxy_url, headers=_headers, data=body_str, timeout=15)
         result = resp.json()
         response_body = result["data"]["data"]["response"]["body"]
-        return json.loads(response_body)
+        play_data = json.loads(response_body)
+        if str(play_data.get("code")) != "200" or not play_data.get("body"):
+            raise ValueError(
+                f"咪咕返回异常 code={play_data.get('code')} "
+                f"rid={play_data.get('rid')} message={play_data.get('message')}"
+            )
+        return play_data
     except Exception as e:
         print(f"Apipost 返回解析失败: {e}")
         # ✅ 修复点1：安全地打印异常日志，避免 NameError 引起的二次崩溃
@@ -336,7 +340,8 @@ def append_All_Live(live, flag, data):
             print(f'频道 [{channel_name}] rateType={rate} → 更新成功')
             return
 
-        except (RequestException, KeyError, IndexError, json.JSONDecodeError) as e:
+        except (RequestException, KeyError, IndexError, ValueError, TypeError,
+                AttributeError, json.JSONDecodeError) as e:
             if attempt < max_retries:
                 delay = (base_delay ** attempt) + random.uniform(0.5, 1.5)
                 print(f'频道 [{channel_name}] 第 {attempt} 次请求失败 ({e})，将在 {delay:.2f} 秒后重试...')
@@ -348,7 +353,17 @@ def append_All_Live(live, flag, data):
 def update(live, url):
     global FLAG, All_Live
     pool = ThreadPoolExecutor(thread_num)
-    response = requests.get(url, headers=headers).json()
+    response = None
+    for attempt in range(1, 4):
+        try:
+            response = requests.get(url, headers=headers, timeout=15).json()
+            break
+        except RequestException as e:
+            print(f'分类 [{live}] 列表请求第 {attempt} 次失败 ({e})')
+            if attempt == 3:
+                pool.shutdown()
+                raise
+            time.sleep(2 ** attempt)
     # 提取初始列表
     rawList = response["body"]["dataList"]
     
@@ -378,7 +393,10 @@ def main():
     for live in lives:
         print(f"\n分类 ----- [{live}] ----- 开始更新...")
         url = f'https://program-sc.miguvideo.com/live/v2/tv-data/{LIVE[live]}'
-        update(live, url)
+        try:
+            update(live, url)
+        except Exception as e:
+            print(f'分类 [{live}] 更新失败，已跳过：{e}')
     
     for content in All_Live:
         if content:
