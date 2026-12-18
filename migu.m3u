@@ -428,9 +428,6 @@ https://gslbmgsplive.miguvideo.com/migu/kailu/sxylpd/51/20250804/index.m3u8?msis
 
 # ================================== 电视剧轮播 ==================================
 
-#EXTINF:-1 tvg-id="drama-新三国" tvg-name="【新三国】",group-title="电视剧轮播",【新三国】
-https://lunbo.ottiptv.cc/yy/1382851415
-
 #EXTINF:-1 tvg-id="drama-三国演义94年经典版" tvg-name="三国演义94年经典版",group-title="电视剧轮播",三国演义94年经典版
 https://lunbo.ottiptv.cc/yy/1354936241
 
@@ -467,8 +464,8 @@ https://live.metshop.top/huya/23824164
 #EXTINF:-1 tvg-id="drama-扫黄先锋" tvg-name="扫黄先锋",group-title="电视剧轮播",扫黄先锋
 https://live.metshop.top/huya/29465855
 
-#EXTINF:-1 tvg-id="drama-新三国24h经典好剧" tvg-name="新三国~24h经典好剧",group-title="电视剧轮播",新三国~24h经典好剧
-https://lunbo.ottiptv.cc/yy/1354744544
+#EXTINF:-1 tvg-id="drama-新三国高清" tvg-name="新三国 高清",group-title="电视剧轮播",新三国 高清
+https://lunbo.ottiptv.cc/huya/29863394
 
 #EXTINF:-1 tvg-id="drama-无心法师" tvg-name="无心法师",group-title="电视剧轮播",无心法师
 https://live.metshop.top/huya/30080233

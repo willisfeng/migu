@@ -39,18 +39,23 @@ ROTATION_SOURCES = [
     "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
     "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",
 ]
-# YY 轮播源：补充 vbskycn 列表里没有的三国演义（94 版 / 新三国）
+# YY 轮播源：补充 vbskycn 列表里没有的三国演义 94 版（YY 源只有 540p）
 YY_ROTATION_SOURCES = [
     "https://gh-proxy.com/https://raw.githubusercontent.com/peterHchina/iptv/master/yylunbo.m3u",
     "https://raw.githubusercontent.com/peterHchina/iptv/master/yylunbo.m3u",
     "https://cdn.jsdelivr.net/gh/peterHchina/iptv@master/yylunbo.m3u",
+]
+# 固定高清源：YY 转播的「新三国」只有 960x540，这里用虎牙蓝光房间 1080p 版替代。
+# 验证通过后写入，替代动态源里的模糊版本。
+FIXED_HD_SOURCES = [
+    {"name": "新三国 高清", "url": "https://lunbo.ottiptv.cc/huya/29863394", "group": DRAMA_GROUP},
 ]
 DRAMA_KEYWORDS = [
     "倚天屠龙记", "刑事侦缉", "创世纪", "大唐双龙传", "大时代", "妙手仁心",
     "寻秦记", "封神榜", "射雕英雄传", "扫黄先锋", "无心法师", "楚汉骄雄",
     "法政先锋", "法证先锋", "洗冤录", "西游记2", "金枝欲孽", "鉴证实录",
     "陀枪师姐", "鹿鼎记", "金庸武侠", "笑看风云", "野蛮亲家", "寻秦",
-    "三国演义", "新三国",
+    "三国演义",
 ]
 # YY 源里非完整剧集的同名内容，不纳入电视剧轮播
 ROTATION_NAME_EXCLUDES = ["易中天", "吕布"]
@@ -296,6 +301,12 @@ def fetch_rotation_rows():
 
     read_source(ROTATION_SOURCES, "metshop.top/huya")
     read_source(YY_ROTATION_SOURCES, "ottiptv.cc/yy")
+
+    # 固定高清源优先：按房间号去重后插到最前，确保稳定的 1080p 版本
+    room_ids = {r["url"] for r in rows}
+    for row in FIXED_HD_SOURCES:
+        if row["url"] not in room_ids:
+            rows.insert(0, dict(row))
     return rows
 
 
