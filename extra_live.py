@@ -45,11 +45,10 @@ YY_ROTATION_SOURCES = [
     "https://raw.githubusercontent.com/peterHchina/iptv/master/yylunbo.m3u",
     "https://cdn.jsdelivr.net/gh/peterHchina/iptv@master/yylunbo.m3u",
 ]
-# 固定高清源：YY 转播的「新三国」只有 960x540，这里用虎牙蓝光房间 1080p 版替代。
-# 验证通过后写入，替代动态源里的模糊版本。
-FIXED_HD_SOURCES = [
-    {"name": "新三国 高清", "url": "https://lunbo.ottiptv.cc/huya/29863394", "group": DRAMA_GROUP},
-]
+# 固定高清源：暂无「高清 + 纯画面」的新三国源。
+# 虎牙 1080p 房间带主播出镜，YY 纯轮播只有 540p，均不符合要求，故不写入。
+# 如找到合适源，按 {"name":..., "url":..., "group": DRAMA_GROUP} 格式加入即可。
+FIXED_HD_SOURCES = []
 DRAMA_KEYWORDS = [
     "倚天屠龙记", "刑事侦缉", "创世纪", "大唐双龙传", "大时代", "妙手仁心",
     "寻秦记", "封神榜", "射雕英雄传", "扫黄先锋", "无心法师", "楚汉骄雄",
@@ -112,15 +111,15 @@ IPANDA_HOSTS = [
 IPANDA_HEADERS = {"User-Agent": UA, "Referer": "https://live.ipanda.com/"}
 
 
-def _get(url, tries=3):
+def _get(url, tries=2):
     for _ in range(tries):
         try:
-            response = requests.get(url, headers=IPANDA_HEADERS, timeout=10)
+            response = requests.get(url, headers=IPANDA_HEADERS, timeout=6)
             if response.status_code == 200:
                 return response
         except Exception:
             pass
-        time.sleep(0.3)
+        time.sleep(0.2)
     return None
 
 
@@ -167,11 +166,19 @@ def ipanda_url(channel):
 
 
 def build_ipanda():
+    # 每个频道要试多个 CDN 主机，串行会很慢；并发解析后再按原顺序输出
+    with ThreadPoolExecutor(MAX_WORKERS) as pool:
+        futures = {pool.submit(ipanda_url, channel): (name, channel)
+                   for name, channel in IPANDA_CHANNELS}
+        resolved = {}
+        for future in as_completed(futures):
+            channel = futures[future][1]
+            resolved[channel] = future.result()
     channels = []
     for name, channel in IPANDA_CHANNELS:
         channels.append({
             "name": name,
-            "url": ipanda_url(channel),
+            "url": resolved[channel],
             "tvg_id": f"ipanda-{channel}",
             "group": IPANDA_GROUP,
             "logo": IPANDA_LOGO,
@@ -316,10 +323,10 @@ def resolve_rotation(row):
     第三方代理对高频请求会临时返回 403，加退避重试避免误判为下线。
     """
     last = ""
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             resp = requests.get(
-                row["url"], headers={"User-Agent": UA}, timeout=20, stream=True
+                row["url"], headers={"User-Agent": UA}, timeout=10, stream=True
             )
             content_type = resp.headers.get("Content-Type", "")
             ok = resp.status_code == 200 and (
@@ -338,7 +345,7 @@ def resolve_rotation(row):
             last = f"{resp.status_code} {content_type[:20]}"
         except Exception as exc:
             last = str(exc)[:40]
-        time.sleep(0.8 * (attempt + 1))
+        time.sleep(0.3 * (attempt + 1))
     return None, f"{row['name']} 当前不可用（{last}）"
 
 
@@ -352,7 +359,7 @@ def build_rotation():
     print(f"影视轮播：剧集 {len(drama_rows)} + 电影 {len(movie_rows)} 个候选，开始验证...")
     channels = []
     failures = []
-    with ThreadPoolExecutor(3) as pool:
+    with ThreadPoolExecutor(8) as pool:
         futures = [pool.submit(resolve_rotation, row) for row in rows]
         for future in as_completed(futures):
             channel, error = future.result()
