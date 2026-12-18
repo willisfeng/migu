@@ -39,12 +39,21 @@ ROTATION_SOURCES = [
     "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
     "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",
 ]
+# YY 轮播源：补充 vbskycn 列表里没有的三国演义（94 版 / 新三国）
+YY_ROTATION_SOURCES = [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/peterHchina/iptv/master/yylunbo.m3u",
+    "https://raw.githubusercontent.com/peterHchina/iptv/master/yylunbo.m3u",
+    "https://cdn.jsdelivr.net/gh/peterHchina/iptv@master/yylunbo.m3u",
+]
 DRAMA_KEYWORDS = [
     "倚天屠龙记", "刑事侦缉", "创世纪", "大唐双龙传", "大时代", "妙手仁心",
     "寻秦记", "封神榜", "射雕英雄传", "扫黄先锋", "无心法师", "楚汉骄雄",
     "法政先锋", "法证先锋", "洗冤录", "西游记2", "金枝欲孽", "鉴证实录",
     "陀枪师姐", "鹿鼎记", "金庸武侠", "笑看风云", "野蛮亲家", "寻秦",
+    "三国演义", "新三国",
 ]
+# YY 源里非完整剧集的同名内容，不纳入电视剧轮播
+ROTATION_NAME_EXCLUDES = ["易中天", "吕布"]
 
 CATALOG_URL = "https://api.cntv.cn/newList/getMicroLiveChinaList"
 CATALOG_HEADERS = {
@@ -240,43 +249,53 @@ def build_landscape():
 def fetch_rotation_rows():
     """从公开源抓取影视轮播频道，按名称分为剧集/电影两类。
 
-    剧集 -> 电视剧轮播；电影 -> 影视。按房间号去重，避免同一直播重复出现。
+    剧集 -> 电视剧轮播；电影 -> 影视。按「来源+房间号」去重，
+    避免同一直播重复出现。虎牙源覆盖常规剧集，YY 源补充三国演义。
     """
-    text = None
-    for url in ROTATION_SOURCES:
-        try:
-            resp = requests.get(url, headers={"User-Agent": UA}, timeout=30)
-            if resp.status_code == 200 and len(resp.content) > 10000:
-                text = resp.text
-                break
-        except Exception as exc:
-            print(f"[提示] 影视轮播源 {url.split('/')[2]} 不可用：{exc}")
-    if not text:
-        return []
-
     rows = []
     seen_rooms = set()
-    lines = text.splitlines()
-    for i, line in enumerate(lines):
-        if not line.startswith("#EXTINF"):
-            continue
-        name_match = re.search(r",([^,]+)$", line)
-        name = name_match.group(1).strip() if name_match else ""
-        url = lines[i + 1].strip() if i + 1 < len(lines) else ""
-        if not url.startswith("http") or "metshop.top/huya" not in url:
-            continue
-        room = re.search(r"/huya/(\d+)", url)
-        room_id = room.group(1) if room else url
+
+    def add_row(name, url, source):
+        room = re.search(r"/(?:huya|yy)/(\d+)", url)
+        room_id = f"{source}-{room.group(1) if room else url}"
         if room_id in seen_rooms:
-            continue
+            return
+        if any(ex in name for ex in ROTATION_NAME_EXCLUDES):
+            return
         if any(kw in name for kw in DRAMA_KEYWORDS):
             group = DRAMA_GROUP
         elif "电影" in name or "影" in name:
             group = MOVIE_GROUP
         else:
-            continue
+            return
         seen_rooms.add(room_id)
         rows.append({"name": name, "url": url, "group": group})
+
+    def read_source(urls, marker):
+        text = None
+        for url in urls:
+            try:
+                resp = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+                if resp.status_code == 200 and len(resp.content) > 10000:
+                    text = resp.text
+                    break
+            except Exception as exc:
+                print(f"[提示] 影视轮播源 {url.split('/')[2]} 不可用：{exc}")
+        if not text:
+            return
+        lines = text.splitlines()
+        for i, line in enumerate(lines):
+            if not line.startswith("#EXTINF"):
+                continue
+            name_match = re.search(r",([^,]+)$", line)
+            name = name_match.group(1).strip() if name_match else ""
+            url = lines[i + 1].strip() if i + 1 < len(lines) else ""
+            if not url.startswith("http") or marker not in url:
+                continue
+            add_row(name, url, "huya" if marker == "metshop.top/huya" else "yy")
+
+    read_source(ROTATION_SOURCES, "metshop.top/huya")
+    read_source(YY_ROTATION_SOURCES, "ottiptv.cc/yy")
     return rows
 
 
@@ -289,7 +308,7 @@ def resolve_rotation(row):
     for attempt in range(3):
         try:
             resp = requests.get(
-                row["url"], headers={"User-Agent": UA}, timeout=12, stream=True
+                row["url"], headers={"User-Agent": UA}, timeout=20, stream=True
             )
             content_type = resp.headers.get("Content-Type", "")
             ok = resp.status_code == 200 and (
