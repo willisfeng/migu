@@ -2,10 +2,39 @@
 import re
 
 # ====================== 配置 ======================
-input_file = "mig.m3u"          # 你的原始文件
+input_file = "mig.m3u"           # 你的原始文件
+extra_file = "extra.m3u"         # iPanda / 景观直播
 output_full = "migu.m3u"         # 完整排序文件（频道名不动）
 output_cctv = "cctv.migu.m3u"    # 只包含央视的文件（频道名简化）
+
+# 「其它」细化分类：按顺序匹配频道名，命中即归类；都不命中归入「地方」
+OTHER_GROUP_RULES = [
+    ("教育", ["CETV", "教育", "教科", "科教"]),
+    ("少儿", ["卡通", "动画", "少儿", "儿童"]),
+    ("体育", ["体育", "赛事", "体坛", "联赛", "钓鱼", "垂钓", "武术"]),
+    ("影视", ["电影", "影视", "影迷", "放映厅", "剧场", "电视剧"]),
+    ("新闻", ["新闻", "资讯"]),
+    ("纪实", ["纪录", "纪实", "探索", "旅游", "书画", "梨园", "戏曲", "秦腔", "特产", "乡途"]),
+    ("财经", ["财经", "财富"]),
+]
+
+GROUP_PRIORITY = {
+    "央视": 0, "卫视": 1,
+    "新闻": 2, "体育": 3, "影视": 4, "少儿": 5,
+    "教育": 6, "纪实": 7, "财经": 8, "地方": 9,
+    "iPanda": 10, "景观直播": 11, "其它": 12,
+}
 # =================================================
+
+
+def classify_other(name):
+    """按频道名关键词给原「其它」分组细分，无匹配则归入「地方」。"""
+    upper = name.upper()
+    for group, keywords in OTHER_GROUP_RULES:
+        for keyword in keywords:
+            if (keyword.upper() if keyword.isascii() else keyword) in (upper if keyword.isascii() else name):
+                return group
+    return "地方"
 
 def parse_m3u(content):
     channels = []
@@ -43,16 +72,22 @@ def force_https(url):
 def get_group_priority_and_key(extinf):
     name_match = re.search(r',(.+?)$', extinf)
     name = name_match.group(1).strip() if name_match else ""
+    group_match = re.search(r'group-title="([^"]+)"', extinf)
+    original_group = group_match.group(1).strip() if group_match else ""
 
-    if "央视" in extinf or any(c in name.upper() for c in ["CCTV", "CGTN"]):
+    if original_group in ("iPanda", "景观直播"):
+        group = original_group
+    elif "央视" in extinf or any(c in name.upper() for c in ["CCTV", "CGTN"]):
         group = "央视"
-        priority = 0
     elif "卫视" in extinf or "卫视" in name:
         group = "卫视"
-        priority = 1
+    elif original_group in GROUP_PRIORITY and original_group not in ("其它",):
+        # 已经分好的细分分组（重复运行时保持不回退）
+        group = original_group
     else:
-        group = "其它"
-        priority = 2
+        group = classify_other(name)
+
+    priority = GROUP_PRIORITY.get(group, 99)
 
     if group == "央视":
         num_match = re.search(r'CCTV(\d+)', name)
@@ -122,23 +157,44 @@ def simplify_cctv_name(extinf):
 
 
 def read_input():
-    """优先读 MIGU.py 的原始输出；不存在时回退到已发布的 migu.m3u 就地修复。"""
+    """合并咪咕原始输出与 extra.m3u（iPanda / 景观直播）。"""
     import os
     if os.path.exists(input_file):
         with open(input_file, "r", encoding="utf-8") as f:
-            return f.read()
-    if os.path.exists(output_full):
+            content = f.read()
+    elif os.path.exists(output_full):
         print(f"[提示] 未找到 {input_file}，改用 {output_full} 就地修复")
         with open(output_full, "r", encoding="utf-8") as f:
-            return f.read()
-    raise FileNotFoundError(f"{input_file} 和 {output_full} 都不存在")
+            content = f.read()
+    else:
+        raise FileNotFoundError(f"{input_file} 和 {output_full} 都不存在")
+
+    if os.path.exists(extra_file):
+        with open(extra_file, "r", encoding="utf-8") as f:
+            extra = f.read()
+        extra_channels = parse_m3u(extra)
+        # 防止 extra 里混进历史输出时重复叠加
+        existing_ids = set(re.findall(r'tvg-id="([^"]+)"', content))
+        extra_channels = [c for c in extra_channels
+                          if not re.search(r'tvg-id="([^"]+)"', c[0])
+                          or re.search(r'tvg-id="([^"]+)"', c[0]).group(1) not in existing_ids]
+        if extra_channels:
+            content += "\n" + "\n".join(
+                line for extinf, url in extra_channels for line in (extinf, url)
+            ) + "\n"
+        print(f"[提示] 已合并 {extra_file}，新增 {len(extra_channels)} 个频道")
+    return content
 
 
 def main():
     content = read_input()
 
-    header_match = re.match(r'(#EXTM3U.*?)(\n#EXTINF:|$)', content, re.DOTALL | re.IGNORECASE)
-    header = header_match.group(1).strip() if header_match else "#EXTM3U"
+    # 只取第一行 #EXTM3U，避免把上次运行遗留的分组分隔注释也当成头部累积
+    header = next(
+        (line.strip() for line in content.splitlines()
+         if line.strip().upper().startswith("#EXTM3U")),
+        "#EXTM3U",
+    )
 
     channels = parse_m3u(content)
 

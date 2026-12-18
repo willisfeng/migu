@@ -5,6 +5,7 @@ echo "==== 开始执行抓取逻辑: $(date -u) ===="
 
 # 1. 在主工作目录执行 Python 和下载 (对应原 steps 逻辑)
 python MIGU.py || true
+python extra_live.py || true
 python sort_m3u.py || true
 
 wget https://github.com/482349841209/rakuten-m3u-generator/raw/refs/heads/master/output/rakuten.m3u -O rkt.m3u  -t 2 --waitretry=5 || true
