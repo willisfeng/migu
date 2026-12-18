@@ -34,6 +34,7 @@ jobs:
         retry_wait_seconds: 30   # 每次重试之间的等待间隔 
         command: |
           python MIGU.py
+          python extra_live.py
           python sort_m3u.py
 
           #wget https://github.com/482349841209/rakuten-m3u-generator/raw/refs/heads/master/output/rakuten.m3u -O rkt.m3u  -t 2 --waitretry=5
@@ -54,9 +55,20 @@ jobs:
         git clone "https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
         cd "$REPO_NAME" || exit 1  # 强制失败时退出
 
+        # 生成结果自检：抓源失败或逻辑回退时直接终止，绝不提交旧结果
+        test -s ../migu.m3u || { echo "migu.m3u 为空，终止提交"; exit 1; }
+        grep -q '电视剧轮播' ../migu.m3u || { echo "缺少 电视剧轮播 分组，疑似回退，终止提交"; exit 1; }
+        grep -q '景观直播' ../migu.m3u || { echo "缺少 景观直播 分组，疑似回退，终止提交"; exit 1; }
+        grep -q 'group-title="iPanda"' ../migu.m3u || { echo "缺少 iPanda 分组，疑似回退，终止提交"; exit 1; }
+        COUNT=$(grep -c '^#EXTINF' ../migu.m3u)
+        echo "migu.m3u 频道数: $COUNT"
+        test "$COUNT" -ge 150 || { echo "频道数异常偏少，终止提交"; exit 1; }
+
         # 后续操作...
         [ -f "../migu.m3u" ] && mv ../migu.m3u ./migu.m3u || true
         [ -f "../cctv.migu.m3u" ] && mv ../cctv.migu.m3u ./cctv.migu.m3u || true
+        # 同步回写 extra.m3u，避免仓库内缓存长期停留在旧版本
+        [ -f "../extra.m3u" ] && mv ../extra.m3u ./extra.m3u || true
         [ -f ../rkt.m3u ] && mv ../rkt.m3u ./rakutentv.m3u || true
         [ -f ../plt.m3u ] && mv ../plt.m3u ./plutotv.m3u || true
 

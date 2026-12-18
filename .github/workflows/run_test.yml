@@ -1,8 +1,11 @@
 name: test rruuns
 
-on: 
-  schedule: 
-    - cron: '*/50 * * * *'
+on:
+  # 已停用定时触发：本工作流与 update_migu.yml 同时写 migu.m3u，
+  # 且 Precision Hourly Sync 会拿着旧代码循环数小时反复推送，导致新结果被还原。
+  # 保留 workflow_dispatch 仅供手动排查，不再自动运行。
+  # schedule:
+  #   - cron: '*/50 * * * *'
   workflow_dispatch:
 
     
@@ -33,9 +36,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash ./run_test.sh
 
-      # --- 延时逻辑：在 UTC 23, 00, 01, 05时段进行整点追踪 ---
+      # --- 已停用整点循环：会长期持有旧代码并重复覆盖线上结果 ---
       - name: Precision Hourly Sync
-        if: success()
+        if: false
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
