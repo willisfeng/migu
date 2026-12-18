@@ -16,7 +16,7 @@ jobs:
   main:
     name: update migu
     runs-on: ubuntu-latest
-    timeout-minutes: 15 # 总超时
+    timeout-minutes: 25 # 总超时（生成阶段较慢，留足余量）
     permissions:
       contents: write  # 允许推送代码
     steps: 
@@ -28,7 +28,7 @@ jobs:
     - name: fetch and modify with Retry
       uses: nick-fields/retry@v4
       with:
-        timeout_minutes: 5    # 单次尝试如果超过 5 分钟就判定为超时
+        timeout_minutes: 12   # 单次生成耗时较长，放宽到 12 分钟
         max_attempts: 2       # 超时后重试 1 次 
         retry_on: timeout     # 只有在超时的时候才触发重试
         retry_wait_seconds: 30   # 每次重试之间的等待间隔 
