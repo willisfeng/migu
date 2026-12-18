@@ -305,6 +305,27 @@ def getddCalcu720p(url, pID):
     return play_url
 
 
+def resolve_final_url(play_url):
+    """跟随 gslb 域名的 302 跳转，拿到真正可播放的地址。
+
+    gslbmgsplive 是带时效签名的调度域名：写入 m3u 后过几小时签名过期，
+    播放器访问就返回 660（空响应）。立即跟随 302 得到 hlszymgsplive 的
+    真实地址更稳定。解析失败时退回原地址，不影响生成。
+    """
+    try:
+        resp = requests.get(
+            play_url, headers={"User-Agent": headers["User-Agent"]},
+            timeout=10, allow_redirects=True, stream=True,
+        )
+        final = resp.url
+        resp.close()
+        if final and final.startswith("http") and final != play_url:
+            return final
+    except Exception as exc:
+        print(f"  [提示] 302 解析失败，沿用原地址：{str(exc)[:60]}")
+    return play_url
+
+
 def append_All_Live(live, flag, data):
     channel_name = data["name"]
     channel_pid = data["pID"]
@@ -330,6 +351,8 @@ def append_All_Live(live, flag, data):
             real_pid = respData.get("body", {}).get("content", {}).get("contId", channel_pid)
             
             playurl = getddCalcu720p(raw_url, real_pid)
+            # 跟随 302，写入真正可播的 hlszymgsplive 地址（gslb 原地址签名过期会 660）
+            playurl = resolve_final_url(playurl)
             rate = respData["body"]["urlInfo"].get("rateType", "未知")
 
             with cache_lock:
