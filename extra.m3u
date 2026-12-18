@@ -148,7 +148,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/lpsgmjng01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hssxf/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-gllj01" tvg-name="河北｜塞罕坝视角2" tvg-logo="https://p2.img.cctvpic.com/uploadimg/2025/03/12/1741744042997187.jpg" group-title="景观直播",河北｜塞罕坝视角2
-https://hlslive1-txy-21.live.cntv.cn/livechina/gllj01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/gllj01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkts03" tvg-name="河北｜河北承德金山岭长城" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/31/b87252e04c80a46836116c24c939bc40.png" group-title="景观直播",河北｜河北承德金山岭长城
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkts03/index.m3u8
@@ -160,7 +160,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzbblh/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzblt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hgsspzxdpb" tvg-name="河南｜永城市日月湖景区" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/11/17/a87697082b1e8bdcbee61f477de231bf.jpg" group-title="景观直播",河南｜永城市日月湖景区
-https://hlslive1-bd-21.a.bdydns.com/livechina/hgsspzxdpb/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hgsspzxdpb/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcdgs" tvg-name="河南｜浉河港镇文新茶村" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2023/10/26/2023102618064415014.jpg" group-title="景观直播",河南｜浉河港镇文新茶村
 https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdgs/index.m3u8
@@ -246,6 +246,9 @@ https://live.metshop.top/huya/11352941
 #EXTINF:-1 tvg-id="movie-古天乐电影" tvg-name="古天乐电影" group-title="影视",古天乐电影
 https://live.metshop.top/huya/29982675
 
+#EXTINF:-1 tvg-id="movie-周星驰电影" tvg-name="周星驰电影" group-title="影视",周星驰电影
+https://live.metshop.top/huya/11342412
+
 #EXTINF:-1 tvg-id="movie-强森电影" tvg-name="强森电影" group-title="影视",强森电影
 https://live.metshop.top/huya/21059581
 
@@ -320,6 +323,9 @@ http://live.metshop.top/huya/21059585?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影谍战片" tvg-name="电影谍战片" group-title="影视",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
+
+#EXTINF:-1 tvg-id="movie-电影贺岁" tvg-name="电影贺岁" group-title="影视",电影贺岁
+http://live.metshop.top/huya/11601971?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影高分动作" tvg-name="电影高分动作" group-title="影视",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
