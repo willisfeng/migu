@@ -22,7 +22,7 @@ GROUP_PRIORITY = {
     "央视": 0, "卫视": 1,
     "新闻": 2, "体育": 3, "影视": 4, "少儿": 5,
     "教育": 6, "纪实": 7, "财经": 8, "地方": 9,
-    "iPanda": 10, "景观直播": 11, "其它": 12,
+    "电视剧轮播": 10, "iPanda": 11, "景观直播": 12, "其它": 13,
 }
 # =================================================
 
@@ -75,7 +75,7 @@ def get_group_priority_and_key(extinf):
     group_match = re.search(r'group-title="([^"]+)"', extinf)
     original_group = group_match.group(1).strip() if group_match else ""
 
-    if original_group in ("iPanda", "景观直播"):
+    if original_group in ("iPanda", "景观直播", "电视剧轮播"):
         group = original_group
     elif "央视" in extinf or any(c in name.upper() for c in ["CCTV", "CGTN"]):
         group = "央视"
@@ -173,16 +173,11 @@ def read_input():
         with open(extra_file, "r", encoding="utf-8") as f:
             extra = f.read()
         extra_channels = parse_m3u(extra)
-        # 防止 extra 里混进历史输出时重复叠加
-        existing_ids = set(re.findall(r'tvg-id="([^"]+)"', content))
-        extra_channels = [c for c in extra_channels
-                          if not re.search(r'tvg-id="([^"]+)"', c[0])
-                          or re.search(r'tvg-id="([^"]+)"', c[0]).group(1) not in existing_ids]
         if extra_channels:
             content += "\n" + "\n".join(
                 line for extinf, url in extra_channels for line in (extinf, url)
             ) + "\n"
-        print(f"[提示] 已合并 {extra_file}，新增 {len(extra_channels)} 个频道")
+        print(f"[提示] 已合并 {extra_file}，追加 {len(extra_channels)} 个频道")
     return content
 
 
@@ -202,17 +197,15 @@ def main():
         print("[警告] 输入中没有可解析的频道，跳过写文件以保留原有输出。")
         return
 
-    # 去重
-    seen = {}
-    unique_channels = []
+    # 去重：后出现的覆盖先出现的（extra.m3u 追加在末尾，保证新抓到的 URL 覆盖旧缓存）
+    unique_map = {}
     for extinf, url in channels:
         url = force_https(url)
         tvg_id = re.search(r'tvg-id="([^"]+)"', extinf)
         tvg_name = re.search(r'tvg-name="([^"]+)"', extinf)
         key = (tvg_id.group(1) if tvg_id else "") or (tvg_name.group(1) if tvg_name else "") or extinf
-        if key not in seen:
-            seen[key] = True
-            unique_channels.append((extinf, url))
+        unique_map[key] = (extinf, url)
+    unique_channels = list(unique_map.values())
 
     # ==================== 生成完整版（频道名不动） ====================
     sorted_channels = sorted(unique_channels, key=lambda x: get_group_priority_and_key(x[0])[0])

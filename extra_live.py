@@ -10,6 +10,7 @@ iPanda：官网 22 路公开直播（成都/都江堰 2 个总频道 + 18 个固
 
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
@@ -27,17 +28,35 @@ IPANDA_LOGO = ("https://p2.img.cctvpic.com/photoAlbum/templet/common/"
 CAMERA_HOST = "gcwbndali.v.myalicdn.com"
 
 LANDSCAPE_GROUP = "景观直播"
+DRAMA_GROUP = "电视剧轮播"
+MOVIE_GROUP = "影视"
+
+# 影视轮播：来自公开 vbskycn/iptv4 列表的虎牙影视「一起看」轮播。
+# 剧集归入「电视剧轮播」，电影归入「影视」；动态抓取、按房间号去重，
+# 不可用的自动跳过。
+ROTATION_SOURCES = [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+    "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",
+]
+DRAMA_KEYWORDS = [
+    "倚天屠龙记", "刑事侦缉", "创世纪", "大唐双龙传", "大时代", "妙手仁心",
+    "寻秦记", "封神榜", "射雕英雄传", "扫黄先锋", "无心法师", "楚汉骄雄",
+    "法政先锋", "法证先锋", "洗冤录", "西游记2", "金枝欲孽", "鉴证实录",
+    "陀枪师姐", "鹿鼎记", "金庸武侠", "笑看风云", "野蛮亲家", "寻秦",
+]
+
 CATALOG_URL = "https://api.cntv.cn/newList/getMicroLiveChinaList"
 CATALOG_HEADERS = {
     "User-Agent": UA,
     "Referer": "https://livechina.cctv.com/",
     "Origin": "https://livechina.cctv.com",
 }
-VDN_API = "https://vdn.live.cntv.cn/api2/live.do"
-PLAY_CDN_HOSTS = [
-    "gctxyc.liveplay.myqcloud.com",
-    "gcalic.v.myalicdn.com",
-    "gccncc.v.wscdns.com",
+# VDN v3 下发的实际播放域名：/livechina/<频道ID>/index.m3u8 直接就是 media playlist，
+# 分片同域名，无需 auth-key。api2/live.do 返回的是旧 CDN，二级清单会连接重置（播不了）。
+HLSLIVE_HOSTS = [
+    "hlslive1-txy-21.live.cntv.cn",
+    "hlslive1-bd-21.a.bdydns.com",
 ]
 MAX_WORKERS = 8
 
@@ -68,7 +87,68 @@ IPANDA_CHANNELS = [
 ]
 
 
+# iPanda 备用 CDN 主机：主清单 + 单变体清单按此顺序尝试
+IPANDA_HOSTS = [
+    CAMERA_HOST,
+    "gcwbndtxy.liveplay.myqcloud.com",
+    "gcwbndbd.a.bdydns.com",
+    "gcwbndcnc.v.wscdns.com",
+    "gcwbndks.v.kcdnvip.com",
+]
+IPANDA_HEADERS = {"User-Agent": UA, "Referer": "https://live.ipanda.com/"}
+
+
+def _get(url, tries=3):
+    for _ in range(tries):
+        try:
+            response = requests.get(url, headers=IPANDA_HEADERS, timeout=10)
+            if response.status_code == 200:
+                return response
+        except Exception:
+            pass
+        time.sleep(0.3)
+    return None
+
+
 def ipanda_url(channel):
+    """把每个频道解析成【单一】直连媒体清单。
+
+    两个「24小时」总频道的主清单含 4 个画质变体，很多播放器会把每个变体
+    当成独立「源」列出，表现为重复频道。这里在生成时选出最高的 720p 变体，
+    只写一条直链；解析失败时回退到主清单（仍只有一条）。
+    """
+    from urllib.parse import urljoin
+
+    for host in IPANDA_HOSTS:
+        master = f"https://{host}/gcwbnd/{channel}_2/index.m3u8"
+        resp = _get(master)
+        if not resp or "#EXTM3U" not in resp.text:
+            continue
+        if "#EXT-X-STREAM-INF" not in resp.text:
+            if "#EXTINF" in resp.text:
+                return master  # 本身就是单变体媒体清单
+            continue
+        # 选分辨率最高的变体
+        lines = resp.text.replace("\r", "").split("\n")
+        best_uri, best_px = None, -1
+        for i, line in enumerate(lines):
+            if not line.startswith("#EXT-X-STREAM-INF"):
+                continue
+            res = re.search(r"RESOLUTION=(\d+)x(\d+)", line)
+            px = int(res.group(1)) * int(res.group(2)) if res else 0
+            uri = next(
+                (lines[j].strip() for j in range(i + 1, len(lines))
+                 if lines[j].strip() and not lines[j].startswith("#")),
+                None,
+            )
+            if uri and px > best_px:
+                best_uri, best_px = uri, px
+        if best_uri:
+            variant = urljoin(master, best_uri)
+            vresp = _get(variant)
+            if vresp and "#EXTINF" in vresp.text and "#EXT-X-STREAM-INF" not in vresp.text:
+                return variant
+    # 全部解析失败：回退到默认主机主清单（仍只写一条，不会重复）
     return f"https://{CAMERA_HOST}/gcwbnd/{channel}_2/index.m3u8"
 
 
@@ -116,26 +196,15 @@ def fetch_catalog():
 
 
 def resolve_landscape(row):
-    """通过 VDN 接口取 HLS，并挑选一条当前可直连的 CDN 线路。"""
+    """用 VDN v3 的 hlslive 直链：/<频道ID>/index.m3u8 即完整媒体清单，无需鉴权。"""
     cid = row["id"]
-    try:
-        url = f"{VDN_API}?channel=pa://cctv_p2p_hd{cid}&client=html5"
-        data = requests.get(url, headers=CATALOG_HEADERS, timeout=12).json()
-    except Exception as exc:
-        return None, f"{row['name']} VDN 请求失败：{exc}"
-
-    if str(data.get("ack")) != "yes":
-        return None, f"{row['name']} 当前不在线（{data.get('tip_msg') or '无信号'}）"
-
-    hls_url = (data.get("hls_url") or {}).get("hls1") or ""
-    if not hls_url.startswith("http"):
-        return None, f"{row['name']} 接口未返回 HLS"
-
-    for host in PLAY_CDN_HOSTS:
-        candidate = re.sub(r"^https?://[^/]+/", f"https://{host}/", hls_url)
+    for host in HLSLIVE_HOSTS:
+        candidate = f"https://{host}/livechina/{cid}/index.m3u8"
         try:
             resp = requests.get(candidate, headers=CATALOG_HEADERS, timeout=10)
-            if resp.status_code == 200 and "#EXTM3U" in resp.text[:200]:
+            # 必须是带分片的 media playlist（含 #EXTINF），纯主清单/占位不算可用
+            if (resp.status_code == 200 and "#EXTM3U" in resp.text[:100]
+                    and "#EXTINF" in resp.text):
                 return {
                     "name": row["name"],
                     "url": candidate,
@@ -145,7 +214,7 @@ def resolve_landscape(row):
                 }, None
         except Exception:
             continue
-    return None, f"{row['name']} 所有 CDN 线路均不可用"
+    return None, f"{row['name']} 所有 hlslive 线路均不可用"
 
 
 def build_landscape():
@@ -163,6 +232,108 @@ def build_landscape():
                 failures.append(error)
     channels.sort(key=lambda c: c["name"])
     print(f"直播中国：成功 {len(channels)} 路，跳过 {len(failures)} 路")
+    for message in failures[:10]:
+        print(f"  - {message}")
+    return channels
+
+
+def fetch_rotation_rows():
+    """从公开源抓取影视轮播频道，按名称分为剧集/电影两类。
+
+    剧集 -> 电视剧轮播；电影 -> 影视。按房间号去重，避免同一直播重复出现。
+    """
+    text = None
+    for url in ROTATION_SOURCES:
+        try:
+            resp = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+            if resp.status_code == 200 and len(resp.content) > 10000:
+                text = resp.text
+                break
+        except Exception as exc:
+            print(f"[提示] 影视轮播源 {url.split('/')[2]} 不可用：{exc}")
+    if not text:
+        return []
+
+    rows = []
+    seen_rooms = set()
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        if not line.startswith("#EXTINF"):
+            continue
+        name_match = re.search(r",([^,]+)$", line)
+        name = name_match.group(1).strip() if name_match else ""
+        url = lines[i + 1].strip() if i + 1 < len(lines) else ""
+        if not url.startswith("http") or "metshop.top/huya" not in url:
+            continue
+        room = re.search(r"/huya/(\d+)", url)
+        room_id = room.group(1) if room else url
+        if room_id in seen_rooms:
+            continue
+        if any(kw in name for kw in DRAMA_KEYWORDS):
+            group = DRAMA_GROUP
+        elif "电影" in name or "影" in name:
+            group = MOVIE_GROUP
+        else:
+            continue
+        seen_rooms.add(room_id)
+        rows.append({"name": name, "url": url, "group": group})
+    return rows
+
+
+def resolve_rotation(row):
+    """验证轮播源当前可播放（返回 video/* 即视为可用）。
+
+    第三方代理对高频请求会临时返回 403，加退避重试避免误判为下线。
+    """
+    last = ""
+    for attempt in range(3):
+        try:
+            resp = requests.get(
+                row["url"], headers={"User-Agent": UA}, timeout=12, stream=True
+            )
+            content_type = resp.headers.get("Content-Type", "")
+            ok = resp.status_code == 200 and (
+                "video" in content_type or "flv" in content_type or "octet" in content_type
+            )
+            resp.close()
+            if ok:
+                prefix = "movie" if row["group"] == MOVIE_GROUP else "drama"
+                return {
+                    "name": row["name"],
+                    "url": row["url"],
+                    "tvg_id": prefix + "-" + re.sub(r"\W+", "", row["name"]),
+                    "group": row["group"],
+                    "logo": "",
+                }, None
+            last = f"{resp.status_code} {content_type[:20]}"
+        except Exception as exc:
+            last = str(exc)[:40]
+        time.sleep(0.8 * (attempt + 1))
+    return None, f"{row['name']} 当前不可用（{last}）"
+
+
+def build_rotation():
+    rows = fetch_rotation_rows()
+    drama_rows = [r for r in rows if r["group"] == DRAMA_GROUP]
+    movie_rows = [r for r in rows if r["group"] == MOVIE_GROUP]
+    if not rows:
+        print("影视轮播：未获取到频道")
+        return []
+    print(f"影视轮播：剧集 {len(drama_rows)} + 电影 {len(movie_rows)} 个候选，开始验证...")
+    channels = []
+    failures = []
+    with ThreadPoolExecutor(3) as pool:
+        futures = [pool.submit(resolve_rotation, row) for row in rows]
+        for future in as_completed(futures):
+            channel, error = future.result()
+            if channel:
+                channels.append(channel)
+            elif error:
+                failures.append(error)
+    channels.sort(key=lambda c: (c["group"], c["name"]))
+    ok_drama = sum(1 for c in channels if c["group"] == DRAMA_GROUP)
+    ok_movie = sum(1 for c in channels if c["group"] == MOVIE_GROUP)
+    print(f"影视轮播：剧集 {ok_drama} 路、电影 {ok_movie} 路成功，跳过 {len(failures)} 路")
     for message in failures[:10]:
         print(f"  - {message}")
     return channels
@@ -191,6 +362,10 @@ def main():
         channels.extend(build_landscape())
     except Exception as exc:
         print(f"[警告] 景观直播抓取失败，不影响 iPanda：{exc}")
+    try:
+        channels.extend(build_rotation())
+    except Exception as exc:
+        print(f"[警告] 影视轮播抓取失败，不影响其它分组：{exc}")
     write_m3u(channels)
 
 
