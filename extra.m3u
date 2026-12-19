@@ -67,7 +67,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao23_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao24_2td.m3u8
 
 #EXTINF:-1 tvg-id="livechina-pshdxg01" tvg-name="云南｜云南红河建水双龙桥" tvg-logo="https://p5.img.cctvpic.com/photoworkspace/2021/09/06/2021090614453258886.jpg" group-title="景观直播",云南｜云南红河建水双龙桥
-https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/pshdxg01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-tyhjtys" tvg-name="云南｜云南驿茶马古道" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/12/01/2023120117424935630.jpg" group-title="景观直播",云南｜云南驿茶马古道
 https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
@@ -85,7 +85,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/fcw03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxmhjyxj/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsyg" tvg-name="云南｜弥勒月亮小镇" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/01/03/a5a18d3a421053350ed4fdba813e232d.jpg" group-title="景观直播",云南｜弥勒月亮小镇
-https://hlslive1-txy-21.live.cntv.cn/livechina/hsyg/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hsyg/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-tms05" tvg-name="云南｜景迈山" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2023/12/15/2023121516171658372.jpg" group-title="景观直播",云南｜景迈山
 https://hlslive1-txy-21.live.cntv.cn/livechina/tms05/index.m3u8
@@ -193,7 +193,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/lsdfgfl/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/wysynf/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-jhs05" tvg-name="西藏｜南迦巴瓦星空" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/07/30/c5f8343f5774e856c23fd1d28a75f183.jpg" group-title="景观直播",西藏｜南迦巴瓦星空
-https://hlslive1-txy-21.live.cntv.cn/livechina/jhs05/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/jhs05/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs06" tvg-name="西藏｜岷山彩门民宿" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2024/03/19/feb2472707f2640e2259c1934e5f8679.jpg" group-title="景观直播",西藏｜岷山彩门民宿
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs06/index.m3u8
@@ -223,7 +223,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/nss01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs01" tvg-name="陕西｜陕西西安大雁塔" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2022/04/13/2022041316100824688.jpg" group-title="景观直播",陕西｜陕西西安大雁塔
-https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hkylxs01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-mdjxxdsb" tvg-name="青海｜仙米国家森林公园" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/27/87dde59706b8a974b5f2797439546f56.jpg" group-title="景观直播",青海｜仙米国家森林公园
 https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxdsb/index.m3u8
@@ -273,9 +273,6 @@ https://lunbo.ottiptv.cc/yy/1354931503
 #EXTINF:-1 tvg-id="movie-夏洛特烦恼国内电影喜剧" tvg-name="夏洛特烦恼-国内电影-喜剧" group-title="影视",夏洛特烦恼-国内电影-喜剧
 https://lunbo.ottiptv.cc/yy/1354936201
 
-#EXTINF:-1 tvg-id="movie-大江大河高分影视推荐" tvg-name="大江大河-高分影视推荐" group-title="影视",大江大河-高分影视推荐
-https://lunbo.ottiptv.cc/yy/1382736806
-
 #EXTINF:-1 tvg-id="movie-大进军全集红色系列电影" tvg-name="大进军全集：红色系列电影" group-title="影视",大进军全集：红色系列电影
 https://lunbo.ottiptv.cc/yy/1382745083
 
@@ -291,9 +288,6 @@ https://lunbo.ottiptv.cc/yy/1382737886
 #EXTINF:-1 tvg-id="movie-怪兽电影" tvg-name="怪兽电影" group-title="影视",怪兽电影
 https://live.metshop.top/huya/21059577
 
-#EXTINF:-1 tvg-id="movie-恐怖电影" tvg-name="恐怖电影" group-title="影视",恐怖电影
-https://lunbo.ottiptv.cc/yy/24066336
-
 #EXTINF:-1 tvg-id="movie-成龙电影" tvg-name="成龙电影" group-title="影视",成龙电影
 https://live.metshop.top/huya/11342386
 
@@ -305,12 +299,6 @@ https://lunbo.ottiptv.cc/yy/1354889019
 
 #EXTINF:-1 tvg-id="movie-李连杰电影" tvg-name="李连杰电影" group-title="影视",李连杰电影
 https://live.metshop.top/huya/11342390
-
-#EXTINF:-1 tvg-id="movie-林正英经典电影" tvg-name="林正英-经典电影" group-title="影视",林正英-经典电影
-https://lunbo.ottiptv.cc/yy/34229877
-
-#EXTINF:-1 tvg-id="movie-林正英僵尸片电影播放中" tvg-name="林正英僵尸片电影播放中." group-title="影视",林正英僵尸片电影播放中.
-https://lunbo.ottiptv.cc/yy/1454088622
 
 #EXTINF:-1 tvg-id="movie-林正英电影" tvg-name="林正英电影" group-title="影视",林正英电影
 https://live.metshop.top/huya/11342421
@@ -335,9 +323,6 @@ https://live.metshop.top/huya/11342414
 
 #EXTINF:-1 tvg-id="movie-王晶电影" tvg-name="王晶电影" group-title="影视",王晶电影
 https://live.metshop.top/huya/11602058
-
-#EXTINF:-1 tvg-id="movie-珍珠港电影" tvg-name="珍珠港-电影" group-title="影视",珍珠港-电影
-https://lunbo.ottiptv.cc/yy/1354936234
 
 #EXTINF:-1 tvg-id="movie-甄子丹电影" tvg-name="甄子丹电影" group-title="影视",甄子丹电影
 https://live.metshop.top/huya/11352935
@@ -429,14 +414,8 @@ https://lunbo.ottiptv.cc/yy/1354932395
 #EXTINF:-1 tvg-id="movie-黄渤电影" tvg-name="黄渤电影" group-title="影视",黄渤电影
 https://live.metshop.top/huya/11352876
 
-#EXTINF:-1 tvg-id="drama-83射雕英雄传" tvg-name="83射雕英雄传" group-title="电视剧轮播",83射雕英雄传
-https://lunbo.ottiptv.cc/yy/1354210357
-
 #EXTINF:-1 tvg-id="drama-三国演义94年经典版" tvg-name="三国演义94年经典版" group-title="电视剧轮播",三国演义94年经典版
 https://lunbo.ottiptv.cc/yy/1354936241
-
-#EXTINF:-1 tvg-id="drama-三国演义1994" tvg-name="三国演义【1994】" group-title="电视剧轮播",三国演义【1994】
-https://lunbo.ottiptv.cc/yy/1354930932
 
 #EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
 https://live.metshop.top/huya/23734246
