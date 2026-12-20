@@ -163,7 +163,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzblt/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hgsspzxdpb/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcdgs" tvg-name="河南｜浉河港镇文新茶村" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2023/10/26/2023102618064415014.jpg" group-title="景观直播",河南｜浉河港镇文新茶村
-https://hlslive1-bd-21.a.bdydns.com/livechina/xjtcdgs/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdgs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hlzycc" tvg-name="河南｜浚县古城景区北城门" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/12/29/8e6935b0396c77a944c95c900e946bc7.jpg" group-title="景观直播",河南｜浚县古城景区北城门
 https://hlslive1-txy-21.live.cntv.cn/livechina/hlzycc/index.m3u8
@@ -181,7 +181,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/djd01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/emsyh/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkts02" tvg-name="湖南｜崀山八角寨" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2024/07/17/1aa480b19cc07424fe66c034a5e239c7.jpg" group-title="景观直播",湖南｜崀山八角寨
-https://hlslive1-txy-21.live.cntv.cn/livechina/hkts02/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hkts02/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zsslstpt" tvg-name="湖南｜田汉文化园" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2024/02/04/275f9861faf24801d14e0b71a84b5384.jpg" group-title="景观直播",湖南｜田汉文化园
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslstpt/index.m3u8
@@ -248,6 +248,9 @@ https://live.metshop.top/huya/11342424
 
 #EXTINF:-1 tvg-id="movie-功夫电影" tvg-name="功夫电影" group-title="影视",功夫电影
 https://live.metshop.top/huya/11352941
+
+#EXTINF:-1 tvg-id="movie-动漫火影疾风传" tvg-name="动漫《火影疾风传》" group-title="影视",动漫《火影疾风传》
+https://lunbo.ottiptv.cc/yy/1459675153
 
 #EXTINF:-1 tvg-id="movie-古天乐电影" tvg-name="古天乐电影" group-title="影视",古天乐电影
 https://live.metshop.top/huya/29982675
@@ -393,6 +396,9 @@ https://lunbo.ottiptv.cc/yy/1382736836
 #EXTINF:-1 tvg-id="movie-科幻电影" tvg-name="科幻电影" group-title="影视",科幻电影
 https://lunbo.ottiptv.cc/yy/1354930209
 
+#EXTINF:-1 tvg-id="movie-粟裕大将影视" tvg-name="粟裕大将-影视" group-title="影视",粟裕大将-影视
+https://lunbo.ottiptv.cc/yy/1354926542
+
 #EXTINF:-1 tvg-id="movie-精彩动作电影" tvg-name="精彩动作电影" group-title="影视",精彩动作电影
 https://lunbo.ottiptv.cc/yy/1382736823
 
@@ -428,6 +434,9 @@ https://lunbo.ottiptv.cc/yy/1354210357
 
 #EXTINF:-1 tvg-id="drama-三国演义94年经典版" tvg-name="三国演义94年经典版" group-title="电视剧轮播",三国演义94年经典版
 https://lunbo.ottiptv.cc/yy/1354936241
+
+#EXTINF:-1 tvg-id="drama-三国演义1994" tvg-name="三国演义【1994】" group-title="电视剧轮播",三国演义【1994】
+https://lunbo.ottiptv.cc/yy/1354930932
 
 #EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
 https://live.metshop.top/huya/23734246
