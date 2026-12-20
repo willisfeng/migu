@@ -381,9 +381,6 @@ http://live.metshop.top/huya/21059585?cdn=alicdn
 #EXTINF:-1 tvg-id="movie-电影谍战片" tvg-name="电影谍战片" group-title="影视",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
 
-#EXTINF:-1 tvg-id="movie-电影贺岁" tvg-name="电影贺岁" group-title="影视",电影贺岁
-http://live.metshop.top/huya/11601971?cdn=alicdn
-
 #EXTINF:-1 tvg-id="movie-电影高分动作" tvg-name="电影高分动作" group-title="影视",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
 
@@ -431,6 +428,9 @@ https://live.metshop.top/huya/11352876
 
 #EXTINF:-1 tvg-id="drama-83射雕英雄传" tvg-name="83射雕英雄传" group-title="电视剧轮播",83射雕英雄传
 https://lunbo.ottiptv.cc/yy/1354210357
+
+#EXTINF:-1 tvg-id="drama-三国演义94年经典版" tvg-name="三国演义94年经典版" group-title="电视剧轮播",三国演义94年经典版
+https://lunbo.ottiptv.cc/yy/1354936241
 
 #EXTINF:-1 tvg-id="drama-三国演义1994" tvg-name="三国演义【1994】" group-title="电视剧轮播",三国演义【1994】
 https://lunbo.ottiptv.cc/yy/1354930932
@@ -494,6 +494,9 @@ https://lunbo.ottiptv.cc/yy/1354930939
 
 #EXTINF:-1 tvg-id="drama-洗冤录" tvg-name="洗冤录" group-title="电视剧轮播",洗冤录
 https://live.metshop.top/huya/29465851
+
+#EXTINF:-1 tvg-id="drama-洗冤录12" tvg-name="洗冤录1-2" group-title="电视剧轮播",洗冤录1-2
+https://lunbo.ottiptv.cc/yy/1382701828
 
 #EXTINF:-1 tvg-id="drama-笑看风云" tvg-name="笑看风云" group-title="电视剧轮播",笑看风云
 https://live.metshop.top/huya/29465858
