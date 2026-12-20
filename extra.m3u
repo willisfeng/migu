@@ -166,7 +166,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hgsspzxdpb/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdgs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hlzycc" tvg-name="河南｜浚县古城景区北城门" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/12/29/8e6935b0396c77a944c95c900e946bc7.jpg" group-title="景观直播",河南｜浚县古城景区北城门
-https://hlslive1-bd-21.a.bdydns.com/livechina/hlzycc/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hlzycc/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-pts01" tvg-name="河南｜红石峡" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/06/06/0c3a37791a22a1a592c674afdf44abca.jpg" group-title="景观直播",河南｜红石峡
 https://hlslive1-txy-21.live.cntv.cn/livechina/pts01/index.m3u8
@@ -223,7 +223,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/nss01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs01" tvg-name="陕西｜陕西西安大雁塔" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2022/04/13/2022041316100824688.jpg" group-title="景观直播",陕西｜陕西西安大雁塔
-https://hlslive1-bd-21.a.bdydns.com/livechina/hkylxs01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-mdjxxdsb" tvg-name="青海｜仙米国家森林公园" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/27/87dde59706b8a974b5f2797439546f56.jpg" group-title="景观直播",青海｜仙米国家森林公园
 https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxdsb/index.m3u8
@@ -263,6 +263,9 @@ https://lunbo.ottiptv.cc/yy/1382736858
 
 #EXTINF:-1 tvg-id="movie-国产大片电影" tvg-name="国产大片电影" group-title="影视",国产大片电影
 https://lunbo.ottiptv.cc/yy/1354926655
+
+#EXTINF:-1 tvg-id="movie-国产电影就是闹着玩的" tvg-name="国产电影-就是闹着玩的" group-title="影视",国产电影-就是闹着玩的
+https://lunbo.ottiptv.cc/yy/1354931503
 
 #EXTINF:-1 tvg-id="movie-夏洛特烦恼国内电影喜剧" tvg-name="夏洛特烦恼-国内电影-喜剧" group-title="影视",夏洛特烦恼-国内电影-喜剧
 https://lunbo.ottiptv.cc/yy/1354936201
@@ -384,6 +387,9 @@ https://lunbo.ottiptv.cc/yy/1382736816
 #EXTINF:-1 tvg-id="movie-疯狂电影人2带你解锁无厘头拍戏" tvg-name="疯狂电影人2带你解锁无厘头拍戏" group-title="影视",疯狂电影人2带你解锁无厘头拍戏
 https://lunbo.ottiptv.cc/yy/1354932426
 
+#EXTINF:-1 tvg-id="movie-碟中谍系列电影" tvg-name="碟中谍系列电影" group-title="影视",碟中谍系列电影
+https://lunbo.ottiptv.cc/yy/1382736836
+
 #EXTINF:-1 tvg-id="movie-科幻电影" tvg-name="科幻电影" group-title="影视",科幻电影
 https://lunbo.ottiptv.cc/yy/1354930209
 
@@ -420,8 +426,14 @@ https://lunbo.ottiptv.cc/yy/1354932395
 #EXTINF:-1 tvg-id="movie-黄渤电影" tvg-name="黄渤电影" group-title="影视",黄渤电影
 https://live.metshop.top/huya/11352876
 
+#EXTINF:-1 tvg-id="drama-83射雕英雄传" tvg-name="83射雕英雄传" group-title="电视剧轮播",83射雕英雄传
+https://lunbo.ottiptv.cc/yy/1354210357
+
 #EXTINF:-1 tvg-id="drama-三国演义94年经典版" tvg-name="三国演义94年经典版" group-title="电视剧轮播",三国演义94年经典版
 https://lunbo.ottiptv.cc/yy/1354936241
+
+#EXTINF:-1 tvg-id="drama-三国演义1994" tvg-name="三国演义【1994】" group-title="电视剧轮播",三国演义【1994】
+https://lunbo.ottiptv.cc/yy/1354930932
 
 #EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
 https://live.metshop.top/huya/23734246
@@ -452,9 +464,6 @@ https://live.metshop.top/huya/29465853
 
 #EXTINF:-1 tvg-id="drama-寻秦记" tvg-name="寻秦记" group-title="电视剧轮播",寻秦记
 https://live.metshop.top/huya/30080146
-
-#EXTINF:-1 tvg-id="drama-寻秦记穿越剧经典" tvg-name="寻秦记-穿越剧经典" group-title="电视剧轮播",寻秦记-穿越剧经典
-https://lunbo.ottiptv.cc/yy/1382749900
 
 #EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
 https://live.metshop.top/huya/29465849
@@ -503,6 +512,9 @@ https://live.metshop.top/huya/29465857
 
 #EXTINF:-1 tvg-id="drama-鹿鼎记" tvg-name="鹿鼎记" group-title="电视剧轮播",鹿鼎记
 https://live.metshop.top/huya/23650774
+
+#EXTINF:-1 tvg-id="drama-鹿鼎记" tvg-name="鹿鼎记" group-title="电视剧轮播",鹿鼎记
+https://lunbo.ottiptv.cc/yy/1460463356
 
 #EXTINF:-1 tvg-id="drama-鹿鼎记周星驰版" tvg-name="鹿鼎记-周星驰版" group-title="电视剧轮播",鹿鼎记-周星驰版
 https://lunbo.ottiptv.cc/yy/1354658049
