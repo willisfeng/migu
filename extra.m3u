@@ -139,7 +139,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/xwh01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjjsrsm/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcdhsz" tvg-name="河北｜京娘湖 视角2" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/03/20/231b822ac4a5c3c10b1b49010926839e.jpg" group-title="景观直播",河北｜京娘湖 视角2
-https://hlslive1-bd-21.a.bdydns.com/livechina/xjtcdhsz/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdhsz/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-lpsgmjng01" tvg-name="河北｜南川老街" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/25/5b593ec1a2e4a39af5fd16b885b45d09.jpg" group-title="景观直播",河北｜南川老街
 https://hlslive1-txy-21.live.cntv.cn/livechina/lpsgmjng01/index.m3u8
@@ -187,7 +187,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hkts02/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslstpt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-lsdfgfl" tvg-name="甘肃｜漳县贵清山植物园" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/04/30/ca3c90b914631ade5c1a81cfc5b49fcf.jpg" group-title="景观直播",甘肃｜漳县贵清山植物园
-https://hlslive1-bd-21.a.bdydns.com/livechina/lsdfgfl/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/lsdfgfl/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-wysynf" tvg-name="福建｜武夷山玉女峰" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2023/03/16/eb0f2e3c84802be6c0305b19d93b841f.jpg" group-title="景观直播",福建｜武夷山玉女峰
 https://hlslive1-txy-21.live.cntv.cn/livechina/wysynf/index.m3u8
@@ -432,9 +432,6 @@ https://live.metshop.top/huya/11352876
 #EXTINF:-1 tvg-id="drama-83射雕英雄传" tvg-name="83射雕英雄传" group-title="电视剧轮播",83射雕英雄传
 https://lunbo.ottiptv.cc/yy/1354210357
 
-#EXTINF:-1 tvg-id="drama-三国演义94年经典版" tvg-name="三国演义94年经典版" group-title="电视剧轮播",三国演义94年经典版
-https://lunbo.ottiptv.cc/yy/1354936241
-
 #EXTINF:-1 tvg-id="drama-三国演义1994" tvg-name="三国演义【1994】" group-title="电视剧轮播",三国演义【1994】
 https://lunbo.ottiptv.cc/yy/1354930932
 
@@ -497,9 +494,6 @@ https://lunbo.ottiptv.cc/yy/1354930939
 
 #EXTINF:-1 tvg-id="drama-洗冤录" tvg-name="洗冤录" group-title="电视剧轮播",洗冤录
 https://live.metshop.top/huya/29465851
-
-#EXTINF:-1 tvg-id="drama-洗冤录12" tvg-name="洗冤录1-2" group-title="电视剧轮播",洗冤录1-2
-https://lunbo.ottiptv.cc/yy/1382701828
 
 #EXTINF:-1 tvg-id="drama-笑看风云" tvg-name="笑看风云" group-title="电视剧轮播",笑看风云
 https://live.metshop.top/huya/29465858
