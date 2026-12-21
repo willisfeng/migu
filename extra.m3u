@@ -99,9 +99,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hsxhdxg/index.m3u8
 #EXTINF:-1 tvg-id="livechina-dlst03" tvg-name="北京｜古北水镇" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/03/27/c849531d2108af77aa290c5e8e587adf.jpg" group-title="景观直播",北京｜古北水镇
 https://hlslive1-txy-21.live.cntv.cn/livechina/dlst03/index.m3u8
 
-#EXTINF:-1 tvg-id="livechina-hkylxs03" tvg-name="吉林｜北山公园" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2025/01/08/acca6b749e7238c6e049269246eca720.jpg" group-title="景观直播",吉林｜北山公园
-https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs03/index.m3u8
-
 #EXTINF:-1 tvg-id="livechina-hsxksqj" tvg-name="吉林｜朱雀云顶远眺" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2025/01/08/1bcb106b032729c95ccb3dcba6652e73.jpg" group-title="景观直播",吉林｜朱雀云顶远眺
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsxksqj/index.m3u8
 
@@ -133,7 +130,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan05/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hspyt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xwh01" tvg-name="江苏｜玄武湖景区" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/03/16/f960a73f007eefa6a64e810a6a625a5c.jpg" group-title="景观直播",江苏｜玄武湖景区
-https://hlslive1-bd-21.a.bdydns.com/livechina/xwh01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/xwh01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjjsrsm" tvg-name="河北｜京娘湖 视角1" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/03/20/cfcfb61c907fa1077e4092985c9615c7.jpg" group-title="景观直播",河北｜京娘湖 视角1
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjjsrsm/index.m3u8
