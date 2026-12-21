@@ -7,7 +7,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao01_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao02" tvg-name="成都·成年园B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·成年园B
-https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao02_2_720P/playlist.m3u8?wsApp=HLS
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao02_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao03" tvg-name="成都·六号别墅A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·六号别墅A
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao03_2/index.m3u8
@@ -22,13 +22,13 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao05_2/index.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao06_2/index.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao07" tvg-name="成都·母子园A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·母子园A
-https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao07_2_720P/playlist.m3u8?wsApp=HLS
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao07_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao08" tvg-name="成都·母子园B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·母子园B
-https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao08_2_720P/playlist.m3u8?wsApp=HLS
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao08_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao09" tvg-name="成都·一号别墅A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·一号别墅A
-https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao09_2_720P/playlist.m3u8?wsApp=HLS
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao09_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao10" tvg-name="成都·一号别墅B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·一号别墅B
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao10_2td.m3u8
@@ -73,7 +73,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylxs12" tvg-name="云南｜保山板桥镇青龙街" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2024/01/03/b3a665d65211384538e8ed3b8779e1e4.jpg" group-title="景观直播",云南｜保山板桥镇青龙街
-https://hlslive1-txy-21.live.cntv.cn/livechina/ylxs12/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/ylxs12/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-dhyyqsm" tvg-name="云南｜勐焕大金塔" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2024/01/03/348520e0de7227ca107d71213283e7d0.jpg" group-title="景观直播",云南｜勐焕大金塔
 https://hlslive1-txy-21.live.cntv.cn/livechina/dhyyqsm/index.m3u8
@@ -133,7 +133,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan05/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hspyt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xwh01" tvg-name="江苏｜玄武湖景区" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/03/16/f960a73f007eefa6a64e810a6a625a5c.jpg" group-title="景观直播",江苏｜玄武湖景区
-https://hlslive1-bd-21.a.bdydns.com/livechina/xwh01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/xwh01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjjsrsm" tvg-name="河北｜京娘湖 视角1" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/03/20/cfcfb61c907fa1077e4092985c9615c7.jpg" group-title="景观直播",河北｜京娘湖 视角1
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjjsrsm/index.m3u8
@@ -217,7 +217,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/ylh04/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/taishan02/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-blg03" tvg-name="陕西｜西安钟楼" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/01/06/ae957d703296bf827636875ab6722c6a.jpg" group-title="景观直播",陕西｜西安钟楼
-https://hlslive1-bd-21.a.bdydns.com/livechina/blg03/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-nss01" tvg-name="陕西｜阎良关山石川河风景区" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2023/11/22/2023112213302942727.jpg" group-title="景观直播",陕西｜阎良关山石川河风景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/nss01/index.m3u8
