@@ -130,7 +130,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/djyqyl1/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/taishan05/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hspyt" tvg-name="江苏｜江苏徐州之夜" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2023/10/10/2023101015421068638.jpg" group-title="景观直播",江苏｜江苏徐州之夜
-https://hlslive1-bd-21.a.bdydns.com/livechina/hspyt/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hspyt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xwh01" tvg-name="江苏｜玄武湖景区" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/03/16/f960a73f007eefa6a64e810a6a625a5c.jpg" group-title="景观直播",江苏｜玄武湖景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/xwh01/index.m3u8
@@ -163,7 +163,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzblt/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hgsspzxdpb/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcdgs" tvg-name="河南｜浉河港镇文新茶村" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2023/10/26/2023102618064415014.jpg" group-title="景观直播",河南｜浉河港镇文新茶村
-https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdgs/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/xjtcdgs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hlzycc" tvg-name="河南｜浚县古城景区北城门" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/12/29/8e6935b0396c77a944c95c900e946bc7.jpg" group-title="景观直播",河南｜浚县古城景区北城门
 https://hlslive1-txy-21.live.cntv.cn/livechina/hlzycc/index.m3u8
@@ -178,7 +178,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcmys/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/djd01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-emsyh" tvg-name="浙江｜嵊泗县中心渔港" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2024/01/12/2024011217273525626.jpg" group-title="景观直播",浙江｜嵊泗县中心渔港
-https://hlslive1-txy-21.live.cntv.cn/livechina/emsyh/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/emsyh/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkts02" tvg-name="湖南｜崀山八角寨" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2024/07/17/1aa480b19cc07424fe66c034a5e239c7.jpg" group-title="景观直播",湖南｜崀山八角寨
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkts02/index.m3u8
@@ -200,9 +200,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs06/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ahhs01" tvg-name="西藏｜甲岗拉姆雪山及县城湿地" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/08/18/92b3ff3155bf0f269dc7ca8a0513bed7.jpg" group-title="景观直播",西藏｜甲岗拉姆雪山及县城湿地
 https://hlslive1-txy-21.live.cntv.cn/livechina/ahhs01/index.m3u8
-
-#EXTINF:-1 tvg-id="livechina-ljgcdsc" tvg-name="辽宁｜沈阳浑河桥" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/04/04/d4a28366673e39acc6259fbb11b27a25.jpg" group-title="景观直播",辽宁｜沈阳浑河桥
-https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcdsc/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hswlf" tvg-name="重庆｜巫山长江大桥" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2023/04/03/4bf41d783ed103dd1c2885beb4dd2720.jpg" group-title="景观直播",重庆｜巫山长江大桥
 https://hlslive1-txy-21.live.cntv.cn/livechina/hswlf/index.m3u8
@@ -246,8 +243,14 @@ https://live.metshop.top/huya/11352941
 #EXTINF:-1 tvg-id="movie-古天乐电影" tvg-name="古天乐电影" group-title="影视",古天乐电影
 https://live.metshop.top/huya/29982675
 
+#EXTINF:-1 tvg-id="movie-周星驰电影" tvg-name="周星驰电影" group-title="影视",周星驰电影
+https://live.metshop.top/huya/11342412
+
 #EXTINF:-1 tvg-id="movie-强森电影" tvg-name="强森电影" group-title="影视",强森电影
 https://live.metshop.top/huya/21059581
+
+#EXTINF:-1 tvg-id="movie-怪兽电影" tvg-name="怪兽电影" group-title="影视",怪兽电影
+https://live.metshop.top/huya/21059577
 
 #EXTINF:-1 tvg-id="movie-成龙电影" tvg-name="成龙电影" group-title="影视",成龙电影
 https://live.metshop.top/huya/11342386
@@ -305,6 +308,9 @@ http://live.metshop.top/huya/11342423?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影梁家辉" tvg-name="电影梁家辉" group-title="影视",电影梁家辉
 http://live.metshop.top/huya/11342429?cdn=alicdn
+
+#EXTINF:-1 tvg-id="movie-电影犯罪片" tvg-name="电影犯罪片" group-title="影视",电影犯罪片
+http://live.metshop.top/huya/11352974?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影蜘蛛侠" tvg-name="电影蜘蛛侠" group-title="影视",电影蜘蛛侠
 http://live.metshop.top/huya/21059599?cdn=alicdn
