@@ -91,7 +91,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hsyg/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/tms05/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-taishan01" tvg-name="云南｜樱花谷" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2023/12/14/2023121417050018292.jpg" group-title="景观直播",云南｜樱花谷
-https://hlslive1-bd-21.a.bdydns.com/livechina/taishan01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/taishan01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsxhdxg" tvg-name="云南｜瓦窑镇瓦窑码头" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2024/01/03/bc133fe0783e242ff439a562b9c1e475.jpg" group-title="景观直播",云南｜瓦窑镇瓦窑码头
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsxhdxg/index.m3u8
@@ -139,7 +139,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/xwh01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjjsrsm/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcdhsz" tvg-name="河北｜京娘湖 视角2" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/03/20/231b822ac4a5c3c10b1b49010926839e.jpg" group-title="景观直播",河北｜京娘湖 视角2
-https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdhsz/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/xjtcdhsz/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-lpsgmjng01" tvg-name="河北｜南川老街" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/25/5b593ec1a2e4a39af5fd16b885b45d09.jpg" group-title="景观直播",河北｜南川老街
 https://hlslive1-txy-21.live.cntv.cn/livechina/lpsgmjng01/index.m3u8
@@ -213,6 +213,9 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcwglytylxs/index.m3u8
 #EXTINF:-1 tvg-id="livechina-ylh04" tvg-name="重庆｜李子坝站" tvg-logo="https://p1.img.cctvpic.com/photoworkspace/2021/01/05/2021010517313552306.jpg" group-title="景观直播",重庆｜李子坝站
 https://hlslive1-txy-21.live.cntv.cn/livechina/ylh04/index.m3u8
 
+#EXTINF:-1 tvg-id="livechina-taishan02" tvg-name="陕西｜乾陵景区" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2024/09/11/c1b0436c655929bf1a7d590320a959df.jpg" group-title="景观直播",陕西｜乾陵景区
+https://hlslive1-txy-21.live.cntv.cn/livechina/taishan02/index.m3u8
+
 #EXTINF:-1 tvg-id="livechina-blg03" tvg-name="陕西｜西安钟楼" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/01/06/ae957d703296bf827636875ab6722c6a.jpg" group-title="景观直播",陕西｜西安钟楼
 https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 
@@ -266,9 +269,6 @@ https://lunbo.ottiptv.cc/yy/1354926655
 
 #EXTINF:-1 tvg-id="movie-国产电影就是闹着玩的" tvg-name="国产电影-就是闹着玩的" group-title="影视",国产电影-就是闹着玩的
 https://lunbo.ottiptv.cc/yy/1354931503
-
-#EXTINF:-1 tvg-id="movie-夏洛特烦恼国内电影喜剧" tvg-name="夏洛特烦恼-国内电影-喜剧" group-title="影视",夏洛特烦恼-国内电影-喜剧
-https://lunbo.ottiptv.cc/yy/1354936201
 
 #EXTINF:-1 tvg-id="movie-大江大河高分影视推荐" tvg-name="大江大河-高分影视推荐" group-title="影视",大江大河-高分影视推荐
 https://lunbo.ottiptv.cc/yy/1382736806
@@ -390,9 +390,6 @@ https://lunbo.ottiptv.cc/yy/1382736809
 #EXTINF:-1 tvg-id="movie-罪犯电影" tvg-name="罪犯电影" group-title="影视",罪犯电影
 https://live.metshop.top/huya/11352962
 
-#EXTINF:-1 tvg-id="movie-谍影重重五季全" tvg-name="谍影重重五季全" group-title="影视",谍影重重五季全
-https://lunbo.ottiptv.cc/yy/1382735570
-
 #EXTINF:-1 tvg-id="movie-贺岁电影" tvg-name="贺岁电影" group-title="影视",贺岁电影
 https://live.metshop.top/huya/11601986
 
@@ -411,12 +408,6 @@ https://live.metshop.top/huya/11352876
 #EXTINF:-1 tvg-id="drama-83射雕英雄传" tvg-name="83射雕英雄传" group-title="电视剧轮播",83射雕英雄传
 https://lunbo.ottiptv.cc/yy/1354210357
 
-#EXTINF:-1 tvg-id="drama-三国演义94年经典版" tvg-name="三国演义94年经典版" group-title="电视剧轮播",三国演义94年经典版
-https://lunbo.ottiptv.cc/yy/1354936241
-
-#EXTINF:-1 tvg-id="drama-三国演义1994" tvg-name="三国演义【1994】" group-title="电视剧轮播",三国演义【1994】
-https://lunbo.ottiptv.cc/yy/1354930932
-
 #EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
 https://lunbo.ottiptv.cc/yy/1354282410
 
@@ -434,9 +425,6 @@ https://live.metshop.top/huya/29465853
 
 #EXTINF:-1 tvg-id="drama-寻秦记" tvg-name="寻秦记" group-title="电视剧轮播",寻秦记
 https://live.metshop.top/huya/30080146
-
-#EXTINF:-1 tvg-id="drama-寻秦记穿越剧经典" tvg-name="寻秦记-穿越剧经典" group-title="电视剧轮播",寻秦记-穿越剧经典
-https://lunbo.ottiptv.cc/yy/1382749900
 
 #EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
 https://lunbo.ottiptv.cc/yy/1353426319
