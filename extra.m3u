@@ -73,7 +73,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylxs12" tvg-name="云南｜保山板桥镇青龙街" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2024/01/03/b3a665d65211384538e8ed3b8779e1e4.jpg" group-title="景观直播",云南｜保山板桥镇青龙街
-https://hlslive1-bd-21.a.bdydns.com/livechina/ylxs12/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/ylxs12/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-dhyyqsm" tvg-name="云南｜勐焕大金塔" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2024/01/03/348520e0de7227ca107d71213283e7d0.jpg" group-title="景观直播",云南｜勐焕大金塔
 https://hlslive1-txy-21.live.cntv.cn/livechina/dhyyqsm/index.m3u8
@@ -139,7 +139,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/xwh01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjjsrsm/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcdhsz" tvg-name="河北｜京娘湖 视角2" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/03/20/231b822ac4a5c3c10b1b49010926839e.jpg" group-title="景观直播",河北｜京娘湖 视角2
-https://hlslive1-bd-21.a.bdydns.com/livechina/xjtcdhsz/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdhsz/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-lpsgmjng01" tvg-name="河北｜南川老街" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/25/5b593ec1a2e4a39af5fd16b885b45d09.jpg" group-title="景观直播",河北｜南川老街
 https://hlslive1-txy-21.live.cntv.cn/livechina/lpsgmjng01/index.m3u8
@@ -445,9 +445,6 @@ https://lunbo.ottiptv.cc/yy/1354930932
 https://live.metshop.top/huya/23734246
 
 #EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
-https://lunbo.ottiptv.cc/yy/33300793
-
-#EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
 https://lunbo.ottiptv.cc/yy/1354282410
 
 #EXTINF:-1 tvg-id="drama-刑事侦缉档案" tvg-name="刑事侦缉档案" group-title="电视剧轮播",刑事侦缉档案
@@ -524,6 +521,9 @@ https://live.metshop.top/huya/29465857
 
 #EXTINF:-1 tvg-id="drama-鹿鼎记" tvg-name="鹿鼎记" group-title="电视剧轮播",鹿鼎记
 https://live.metshop.top/huya/23650774
+
+#EXTINF:-1 tvg-id="drama-鹿鼎记" tvg-name="鹿鼎记" group-title="电视剧轮播",鹿鼎记
+https://lunbo.ottiptv.cc/yy/1460463356
 
 #EXTINF:-1 tvg-id="drama-鹿鼎记周星驰版" tvg-name="鹿鼎记-周星驰版" group-title="电视剧轮播",鹿鼎记-周星驰版
 https://lunbo.ottiptv.cc/yy/1354658049
