@@ -70,7 +70,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao24_2td.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-tyhjtys" tvg-name="云南｜云南驿茶马古道" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/12/01/2023120117424935630.jpg" group-title="景观直播",云南｜云南驿茶马古道
-https://hlslive1-bd-21.a.bdydns.com/livechina/tyhjtys/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylxs12" tvg-name="云南｜保山板桥镇青龙街" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2024/01/03/b3a665d65211384538e8ed3b8779e1e4.jpg" group-title="景观直播",云南｜保山板桥镇青龙街
 https://hlslive1-txy-21.live.cntv.cn/livechina/ylxs12/index.m3u8
@@ -290,9 +290,6 @@ https://lunbo.ottiptv.cc/yy/1382737886
 
 #EXTINF:-1 tvg-id="movie-怪兽电影" tvg-name="怪兽电影" group-title="影视",怪兽电影
 https://live.metshop.top/huya/21059577
-
-#EXTINF:-1 tvg-id="movie-恐怖电影" tvg-name="恐怖电影" group-title="影视",恐怖电影
-https://lunbo.ottiptv.cc/yy/24066336
 
 #EXTINF:-1 tvg-id="movie-成龙电影" tvg-name="成龙电影" group-title="影视",成龙电影
 https://live.metshop.top/huya/11342386
