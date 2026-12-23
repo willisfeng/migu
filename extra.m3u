@@ -70,7 +70,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao24_2td.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-tyhjtys" tvg-name="云南｜云南驿茶马古道" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/12/01/2023120117424935630.jpg" group-title="景观直播",云南｜云南驿茶马古道
-https://hlslive1-bd-21.a.bdydns.com/livechina/tyhjtys/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylxs12" tvg-name="云南｜保山板桥镇青龙街" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2024/01/03/b3a665d65211384538e8ed3b8779e1e4.jpg" group-title="景观直播",云南｜保山板桥镇青龙街
 https://hlslive1-txy-21.live.cntv.cn/livechina/ylxs12/index.m3u8
@@ -104,9 +104,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsxksqj" tvg-name="吉林｜朱雀云顶远眺" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2025/01/08/1bcb106b032729c95ccb3dcba6652e73.jpg" group-title="景观直播",吉林｜朱雀云顶远眺
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsxksqj/index.m3u8
-
-#EXTINF:-1 tvg-id="livechina-zh03" tvg-name="吉林｜松花江吉林市区段" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/09/27/2023092711222477866.jpg" group-title="景观直播",吉林｜松花江吉林市区段
-https://hlslive1-txy-21.live.cntv.cn/livechina/zh03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zsslsjjfsd" tvg-name="四川｜安顺廊桥" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/28/6f92d4de2ab227d2fc31f02e0b8553ed.jpg" group-title="景观直播",四川｜安顺廊桥
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslsjjfsd/index.m3u8
@@ -518,6 +515,9 @@ https://live.metshop.top/huya/29465857
 
 #EXTINF:-1 tvg-id="drama-鹿鼎记" tvg-name="鹿鼎记" group-title="电视剧轮播",鹿鼎记
 https://live.metshop.top/huya/23650774
+
+#EXTINF:-1 tvg-id="drama-鹿鼎记" tvg-name="鹿鼎记" group-title="电视剧轮播",鹿鼎记
+https://lunbo.ottiptv.cc/yy/1460463356
 
 #EXTINF:-1 tvg-id="drama-鹿鼎记周星驰版" tvg-name="鹿鼎记-周星驰版" group-title="电视剧轮播",鹿鼎记-周星驰版
 https://lunbo.ottiptv.cc/yy/1354658049
