@@ -96,9 +96,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan01/index.m3u8
 #EXTINF:-1 tvg-id="livechina-hsxhdxg" tvg-name="云南｜瓦窑镇瓦窑码头" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2024/01/03/bc133fe0783e242ff439a562b9c1e475.jpg" group-title="景观直播",云南｜瓦窑镇瓦窑码头
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsxhdxg/index.m3u8
 
-#EXTINF:-1 tvg-id="livechina-dlst03" tvg-name="北京｜古北水镇" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/03/27/c849531d2108af77aa290c5e8e587adf.jpg" group-title="景观直播",北京｜古北水镇
-https://hlslive1-txy-21.live.cntv.cn/livechina/dlst03/index.m3u8
-
 #EXTINF:-1 tvg-id="livechina-hkylxs03" tvg-name="吉林｜北山公园" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2025/01/08/acca6b749e7238c6e049269246eca720.jpg" group-title="景观直播",吉林｜北山公园
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs03/index.m3u8
 
@@ -155,9 +152,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hkts03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjwzbblh" tvg-name="河北｜老龙头景区" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2025/03/26/f062502a0afd6175f6ac4ef9c1fab09a.jpg" group-title="景观直播",河北｜老龙头景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzbblh/index.m3u8
-
-#EXTINF:-1 tvg-id="livechina-zjwzblt" tvg-name="河北｜金梦海湾" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/26/710c31e2d0ffdb9c7d62653f206c58aa.jpg" group-title="景观直播",河北｜金梦海湾
-https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzblt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hgsspzxdpb" tvg-name="河南｜永城市日月湖景区" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/11/17/a87697082b1e8bdcbee61f477de231bf.jpg" group-title="景观直播",河南｜永城市日月湖景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/hgsspzxdpb/index.m3u8
@@ -220,7 +214,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan02/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-nss01" tvg-name="陕西｜阎良关山石川河风景区" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2023/11/22/2023112213302942727.jpg" group-title="景观直播",陕西｜阎良关山石川河风景区
-https://hlslive1-txy-21.live.cntv.cn/livechina/nss01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/nss01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs01" tvg-name="陕西｜陕西西安大雁塔" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2022/04/13/2022041316100824688.jpg" group-title="景观直播",陕西｜陕西西安大雁塔
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs01/index.m3u8
