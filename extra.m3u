@@ -105,6 +105,9 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs03/index.m3u8
 #EXTINF:-1 tvg-id="livechina-hsxksqj" tvg-name="吉林｜朱雀云顶远眺" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2025/01/08/1bcb106b032729c95ccb3dcba6652e73.jpg" group-title="景观直播",吉林｜朱雀云顶远眺
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsxksqj/index.m3u8
 
+#EXTINF:-1 tvg-id="livechina-zh03" tvg-name="吉林｜松花江吉林市区段" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/09/27/2023092711222477866.jpg" group-title="景观直播",吉林｜松花江吉林市区段
+https://hlslive1-txy-21.live.cntv.cn/livechina/zh03/index.m3u8
+
 #EXTINF:-1 tvg-id="livechina-zsslsjjfsd" tvg-name="四川｜安顺廊桥" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/28/6f92d4de2ab227d2fc31f02e0b8553ed.jpg" group-title="景观直播",四川｜安顺廊桥
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslsjjfsd/index.m3u8
 
@@ -151,7 +154,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/gllj01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkts03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjwzbblh" tvg-name="河北｜老龙头景区" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2025/03/26/f062502a0afd6175f6ac4ef9c1fab09a.jpg" group-title="景观直播",河北｜老龙头景区
-https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzbblh/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/zjwzbblh/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjwzblt" tvg-name="河北｜金梦海湾" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/26/710c31e2d0ffdb9c7d62653f206c58aa.jpg" group-title="景观直播",河北｜金梦海湾
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzblt/index.m3u8
@@ -169,7 +172,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hlzycc/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/pts01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcmys" tvg-name="河南｜鲁山县画眉谷景区" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/11/17/c45144da7c5badf415240bbcc2ed5a6d.jpg" group-title="景观直播",河南｜鲁山县画眉谷景区
-https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcmys/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/xjtcmys/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-djd01" tvg-name="浙江｜东极岛" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/03/15/874f47f81f14d8f7693428b697067fc2.jpg" group-title="景观直播",浙江｜东极岛
 https://hlslive1-txy-21.live.cntv.cn/livechina/djd01/index.m3u8
@@ -254,9 +257,6 @@ https://live.metshop.top/huya/29982675
 
 #EXTINF:-1 tvg-id="movie-史诗级科幻电影阿凡达" tvg-name="史诗级科幻电影-阿凡达" group-title="影视",史诗级科幻电影-阿凡达
 https://lunbo.ottiptv.cc/yy/1382735577
-
-#EXTINF:-1 tvg-id="movie-周星驰电影" tvg-name="周星驰电影" group-title="影视",周星驰电影
-https://live.metshop.top/huya/11342412
 
 #EXTINF:-1 tvg-id="movie-国产动作电影" tvg-name="国产动作电影" group-title="影视",国产动作电影
 https://lunbo.ottiptv.cc/yy/1382736858
@@ -377,9 +377,6 @@ http://live.metshop.top/huya/21059585?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影谍战片" tvg-name="电影谍战片" group-title="影视",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
-
-#EXTINF:-1 tvg-id="movie-电影贺岁" tvg-name="电影贺岁" group-title="影视",电影贺岁
-http://live.metshop.top/huya/11601971?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影高分动作" tvg-name="电影高分动作" group-title="影视",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
