@@ -85,7 +85,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/fcw03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxmhjyxj/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsyg" tvg-name="云南｜弥勒月亮小镇" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/01/03/a5a18d3a421053350ed4fdba813e232d.jpg" group-title="景观直播",云南｜弥勒月亮小镇
-https://hlslive1-bd-21.a.bdydns.com/livechina/hsyg/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hsyg/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-tms05" tvg-name="云南｜景迈山" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2023/12/15/2023121516171658372.jpg" group-title="景观直播",云南｜景迈山
 https://hlslive1-txy-21.live.cntv.cn/livechina/tms05/index.m3u8
@@ -213,9 +213,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcwglytylxs/index.m3u8
 #EXTINF:-1 tvg-id="livechina-ylh04" tvg-name="重庆｜李子坝站" tvg-logo="https://p1.img.cctvpic.com/photoworkspace/2021/01/05/2021010517313552306.jpg" group-title="景观直播",重庆｜李子坝站
 https://hlslive1-txy-21.live.cntv.cn/livechina/ylh04/index.m3u8
 
-#EXTINF:-1 tvg-id="livechina-taishan02" tvg-name="陕西｜乾陵景区" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2024/09/11/c1b0436c655929bf1a7d590320a959df.jpg" group-title="景观直播",陕西｜乾陵景区
-https://hlslive1-txy-21.live.cntv.cn/livechina/taishan02/index.m3u8
-
 #EXTINF:-1 tvg-id="livechina-blg03" tvg-name="陕西｜西安钟楼" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/01/06/ae957d703296bf827636875ab6722c6a.jpg" group-title="景观直播",陕西｜西安钟楼
 https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 
@@ -223,7 +220,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/nss01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs01" tvg-name="陕西｜陕西西安大雁塔" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2022/04/13/2022041316100824688.jpg" group-title="景观直播",陕西｜陕西西安大雁塔
-https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hkylxs01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-mdjxxdsb" tvg-name="青海｜仙米国家森林公园" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/27/87dde59706b8a974b5f2797439546f56.jpg" group-title="景观直播",青海｜仙米国家森林公园
 https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxdsb/index.m3u8
