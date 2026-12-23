@@ -141,6 +141,9 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zjjsrsm/index.m3u8
 #EXTINF:-1 tvg-id="livechina-xjtcdhsz" tvg-name="河北｜京娘湖 视角2" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/03/20/231b822ac4a5c3c10b1b49010926839e.jpg" group-title="景观直播",河北｜京娘湖 视角2
 https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdhsz/index.m3u8
 
+#EXTINF:-1 tvg-id="livechina-lpsgmjng01" tvg-name="河北｜南川老街" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/25/5b593ec1a2e4a39af5fd16b885b45d09.jpg" group-title="景观直播",河北｜南川老街
+https://hlslive1-txy-21.live.cntv.cn/livechina/lpsgmjng01/index.m3u8
+
 #EXTINF:-1 tvg-id="livechina-hssxf" tvg-name="河北｜塞罕坝视角1" tvg-logo="https://p4.img.cctvpic.com/uploadimg/2025/03/12/1741744043350542.jpg" group-title="景观直播",河北｜塞罕坝视角1
 https://hlslive1-txy-21.live.cntv.cn/livechina/hssxf/index.m3u8
 
@@ -163,7 +166,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hgsspzxdpb/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdgs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hlzycc" tvg-name="河南｜浚县古城景区北城门" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/12/29/8e6935b0396c77a944c95c900e946bc7.jpg" group-title="景观直播",河南｜浚县古城景区北城门
-https://hlslive1-bd-21.a.bdydns.com/livechina/hlzycc/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hlzycc/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-pts01" tvg-name="河南｜红石峡" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/06/06/0c3a37791a22a1a592c674afdf44abca.jpg" group-title="景观直播",河南｜红石峡
 https://hlslive1-txy-21.live.cntv.cn/livechina/pts01/index.m3u8
