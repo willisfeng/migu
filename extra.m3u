@@ -22,7 +22,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao05_2/index.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao06_2/index.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao07" tvg-name="成都·母子园A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·母子园A
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao07_2td.m3u8
+https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao07_2_720P/playlist.m3u8?wsApp=HLS
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao08" tvg-name="成都·母子园B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·母子园B
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao08_2td.m3u8
@@ -37,7 +37,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao10_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao11" tvg-name="都江堰·吉福A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",都江堰·吉福A
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao11_2td.m3u8
+https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao11_2_720P/playlist.m3u8?wsApp=HLS
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao12" tvg-name="都江堰·瑞喜、乔怡A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",都江堰·瑞喜、乔怡A
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao12_2td.m3u8
@@ -67,7 +67,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao23_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao24_2td.m3u8
 
 #EXTINF:-1 tvg-id="livechina-pshdxg01" tvg-name="云南｜云南红河建水双龙桥" tvg-logo="https://p5.img.cctvpic.com/photoworkspace/2021/09/06/2021090614453258886.jpg" group-title="景观直播",云南｜云南红河建水双龙桥
-https://hlslive1-bd-21.a.bdydns.com/livechina/pshdxg01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-tyhjtys" tvg-name="云南｜云南驿茶马古道" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/12/01/2023120117424935630.jpg" group-title="景观直播",云南｜云南驿茶马古道
 https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
