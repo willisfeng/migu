@@ -4,10 +4,10 @@
 https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao01" tvg-name="成都·成年园A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·成年园A
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao01_2td.m3u8
+https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao01_2_720P/playlist.m3u8?wsApp=HLS
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao02" tvg-name="成都·成年园B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·成年园B
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao02_2td.m3u8
+https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao02_2_720P/playlist.m3u8?wsApp=HLS
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao03" tvg-name="成都·六号别墅A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·六号别墅A
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao03_2/index.m3u8
@@ -25,7 +25,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao06_2/index.m3u8
 https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao07_2_720P/playlist.m3u8?wsApp=HLS
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao08" tvg-name="成都·母子园B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·母子园B
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao08_2td.m3u8
+https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao08_2_720P/playlist.m3u8?wsApp=HLS
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao09" tvg-name="成都·一号别墅A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·一号别墅A
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao09_2td.m3u8
@@ -37,7 +37,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao10_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao11" tvg-name="都江堰·吉福A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",都江堰·吉福A
-https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao11_2_720P/playlist.m3u8?wsApp=HLS
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao11_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao12" tvg-name="都江堰·瑞喜、乔怡A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",都江堰·瑞喜、乔怡A
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao12_2td.m3u8
@@ -233,9 +233,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs05" tvg-name="黑龙江｜嘟噜河省级自然保护区视角2" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2026/05/11/a18b9996b3b94359c5ed378018ccb28b.jpg" group-title="景观直播",黑龙江｜嘟噜河省级自然保护区视角2
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs05/index.m3u8
-
-#EXTINF:-1 tvg-id="livechina-hkts09" tvg-name="黑龙江｜霁虹桥" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2023/03/22/93d6a111b197d22dfe9ac7b86296a7d8.jpg" group-title="景观直播",黑龙江｜霁虹桥
-https://hlslive1-txy-21.live.cntv.cn/livechina/hkts09/index.m3u8
 
 #EXTINF:-1 tvg-id="movie-刘德华电影" tvg-name="刘德华电影" group-title="影视",刘德华电影
 https://live.metshop.top/huya/11342424
