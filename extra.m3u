@@ -208,7 +208,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcdsc/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hswlf/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ljgcwglytylxs" tvg-name="重庆｜巫山长江画卷" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2022/09/22/2022092214285875577.jpg" group-title="景观直播",重庆｜巫山长江画卷
-https://hlslive1-bd-21.a.bdydns.com/livechina/ljgcwglytylxs/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcwglytylxs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylh04" tvg-name="重庆｜李子坝站" tvg-logo="https://p1.img.cctvpic.com/photoworkspace/2021/01/05/2021010517313552306.jpg" group-title="景观直播",重庆｜李子坝站
 https://hlslive1-txy-21.live.cntv.cn/livechina/ylh04/index.m3u8
@@ -257,6 +257,9 @@ https://live.metshop.top/huya/29982675
 
 #EXTINF:-1 tvg-id="movie-史诗级科幻电影阿凡达" tvg-name="史诗级科幻电影-阿凡达" group-title="影视",史诗级科幻电影-阿凡达
 https://lunbo.ottiptv.cc/yy/1382735577
+
+#EXTINF:-1 tvg-id="movie-周星驰电影" tvg-name="周星驰电影" group-title="影视",周星驰电影
+https://live.metshop.top/huya/11342412
 
 #EXTINF:-1 tvg-id="movie-国产动作电影" tvg-name="国产动作电影" group-title="影视",国产动作电影
 https://lunbo.ottiptv.cc/yy/1382736858
@@ -377,6 +380,9 @@ http://live.metshop.top/huya/21059585?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影谍战片" tvg-name="电影谍战片" group-title="影视",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
+
+#EXTINF:-1 tvg-id="movie-电影贺岁" tvg-name="电影贺岁" group-title="影视",电影贺岁
+http://live.metshop.top/huya/11601971?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影高分动作" tvg-name="电影高分动作" group-title="影视",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
