@@ -67,7 +67,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao23_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao24_2td.m3u8
 
 #EXTINF:-1 tvg-id="livechina-pshdxg01" tvg-name="云南｜云南红河建水双龙桥" tvg-logo="https://p5.img.cctvpic.com/photoworkspace/2021/09/06/2021090614453258886.jpg" group-title="景观直播",云南｜云南红河建水双龙桥
-https://hlslive1-bd-21.a.bdydns.com/livechina/pshdxg01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-tyhjtys" tvg-name="云南｜云南驿茶马古道" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/12/01/2023120117424935630.jpg" group-title="景观直播",云南｜云南驿茶马古道
 https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
@@ -103,7 +103,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/dlst03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsxksqj" tvg-name="吉林｜朱雀云顶远眺" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2025/01/08/1bcb106b032729c95ccb3dcba6652e73.jpg" group-title="景观直播",吉林｜朱雀云顶远眺
-https://hlslive1-txy-21.live.cntv.cn/livechina/hsxksqj/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hsxksqj/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zh03" tvg-name="吉林｜松花江吉林市区段" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/09/27/2023092711222477866.jpg" group-title="景观直播",吉林｜松花江吉林市区段
 https://hlslive1-txy-21.live.cntv.cn/livechina/zh03/index.m3u8
@@ -112,7 +112,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zh03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslsjjfsd/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-drs01" tvg-name="安徽｜光明顶" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2021/01/18/2021011812391362607.jpg" group-title="景观直播",安徽｜光明顶
-https://hlslive1-bd-21.a.bdydns.com/livechina/drs01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/drs01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-wgw02" tvg-name="安徽｜卧云峰" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2021/01/18/2021011812383799914.jpg" group-title="景观直播",安徽｜卧云峰
 https://hlslive1-txy-21.live.cntv.cn/livechina/wgw02/index.m3u8
@@ -296,6 +296,9 @@ https://live.metshop.top/huya/11342386
 
 #EXTINF:-1 tvg-id="movie-战争电影" tvg-name="战争电影" group-title="影视",战争电影
 https://live.metshop.top/huya/21059574
+
+#EXTINF:-1 tvg-id="movie-最新好电影1000000" tvg-name="最新好电影1000000" group-title="影视",最新好电影1000000
+https://lunbo.ottiptv.cc/yy/1355171231
 
 #EXTINF:-1 tvg-id="movie-末日系列外国电影合集" tvg-name="末日系列-外国电影合集" group-title="影视",末日系列-外国电影合集
 https://lunbo.ottiptv.cc/yy/1354889019
