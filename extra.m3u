@@ -112,7 +112,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zh03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslsjjfsd/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-drs01" tvg-name="安徽｜光明顶" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2021/01/18/2021011812391362607.jpg" group-title="景观直播",安徽｜光明顶
-https://hlslive1-txy-21.live.cntv.cn/livechina/drs01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/drs01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-wgw02" tvg-name="安徽｜卧云峰" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2021/01/18/2021011812383799914.jpg" group-title="景观直播",安徽｜卧云峰
 https://hlslive1-txy-21.live.cntv.cn/livechina/wgw02/index.m3u8
@@ -306,9 +306,6 @@ https://live.metshop.top/huya/11342390
 #EXTINF:-1 tvg-id="movie-林正英经典电影" tvg-name="林正英-经典电影" group-title="影视",林正英-经典电影
 https://lunbo.ottiptv.cc/yy/34229877
 
-#EXTINF:-1 tvg-id="movie-林正英僵尸片电影播放中" tvg-name="林正英僵尸片电影播放中." group-title="影视",林正英僵尸片电影播放中.
-https://lunbo.ottiptv.cc/yy/1454088622
-
 #EXTINF:-1 tvg-id="movie-林正英电影" tvg-name="林正英电影" group-title="影视",林正英电影
 https://live.metshop.top/huya/11342421
 
@@ -470,9 +467,6 @@ https://lunbo.ottiptv.cc/yy/1382749900
 
 #EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
 https://live.metshop.top/huya/29465849
-
-#EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
-https://lunbo.ottiptv.cc/yy/1353426319
 
 #EXTINF:-1 tvg-id="drama-射雕英雄传" tvg-name="射雕英雄传" group-title="电视剧轮播",射雕英雄传
 https://live.metshop.top/huya/23824164
