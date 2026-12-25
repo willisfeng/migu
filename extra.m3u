@@ -79,7 +79,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/ylxs12/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/dhyyqsm/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-fcw03" tvg-name="云南｜千年古寨曼丢" tvg-logo="https://p5.img.cctvpic.com/photoworkspace/2023/12/20/2023122015581249678.jpg" group-title="景观直播",云南｜千年古寨曼丢
-https://hlslive1-bd-21.a.bdydns.com/livechina/fcw03/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/fcw03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-mdjxxmhjyxj" tvg-name="云南｜寻甸县城区" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2023/12/15/2023121516261376186.jpg" group-title="景观直播",云南｜寻甸县城区
 https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxmhjyxj/index.m3u8
@@ -189,9 +189,6 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zsslstpt/index.m3u8
 #EXTINF:-1 tvg-id="livechina-lsdfgfl" tvg-name="甘肃｜漳县贵清山植物园" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/04/30/ca3c90b914631ade5c1a81cfc5b49fcf.jpg" group-title="景观直播",甘肃｜漳县贵清山植物园
 https://hlslive1-txy-21.live.cntv.cn/livechina/lsdfgfl/index.m3u8
 
-#EXTINF:-1 tvg-id="livechina-wysynf" tvg-name="福建｜武夷山玉女峰" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2023/03/16/eb0f2e3c84802be6c0305b19d93b841f.jpg" group-title="景观直播",福建｜武夷山玉女峰
-https://hlslive1-txy-21.live.cntv.cn/livechina/wysynf/index.m3u8
-
 #EXTINF:-1 tvg-id="livechina-jhs05" tvg-name="西藏｜南迦巴瓦星空" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/07/30/c5f8343f5774e856c23fd1d28a75f183.jpg" group-title="景观直播",西藏｜南迦巴瓦星空
 https://hlslive1-txy-21.live.cntv.cn/livechina/jhs05/index.m3u8
 
@@ -211,7 +208,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hswlf/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcwglytylxs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylh04" tvg-name="重庆｜李子坝站" tvg-logo="https://p1.img.cctvpic.com/photoworkspace/2021/01/05/2021010517313552306.jpg" group-title="景观直播",重庆｜李子坝站
-https://hlslive1-bd-21.a.bdydns.com/livechina/ylh04/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/ylh04/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-taishan02" tvg-name="陕西｜乾陵景区" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2024/09/11/c1b0436c655929bf1a7d590320a959df.jpg" group-title="景观直播",陕西｜乾陵景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/taishan02/index.m3u8
@@ -261,11 +258,17 @@ https://lunbo.ottiptv.cc/yy/1382735577
 #EXTINF:-1 tvg-id="movie-周星驰电影" tvg-name="周星驰电影" group-title="影视",周星驰电影
 https://live.metshop.top/huya/11342412
 
+#EXTINF:-1 tvg-id="movie-国产动作电影" tvg-name="国产动作电影" group-title="影视",国产动作电影
+https://lunbo.ottiptv.cc/yy/1382736858
+
 #EXTINF:-1 tvg-id="movie-国产大片电影" tvg-name="国产大片电影" group-title="影视",国产大片电影
 https://lunbo.ottiptv.cc/yy/1354926655
 
 #EXTINF:-1 tvg-id="movie-国产电影就是闹着玩的" tvg-name="国产电影-就是闹着玩的" group-title="影视",国产电影-就是闹着玩的
 https://lunbo.ottiptv.cc/yy/1354931503
+
+#EXTINF:-1 tvg-id="movie-夏洛特烦恼国内电影喜剧" tvg-name="夏洛特烦恼-国内电影-喜剧" group-title="影视",夏洛特烦恼-国内电影-喜剧
+https://lunbo.ottiptv.cc/yy/1354936201
 
 #EXTINF:-1 tvg-id="movie-大江大河高分影视推荐" tvg-name="大江大河-高分影视推荐" group-title="影视",大江大河-高分影视推荐
 https://lunbo.ottiptv.cc/yy/1382736806
