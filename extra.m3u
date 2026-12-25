@@ -82,7 +82,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/dhyyqsm/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/fcw03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-mdjxxmhjyxj" tvg-name="云南｜寻甸县城区" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2023/12/15/2023121516261376186.jpg" group-title="景观直播",云南｜寻甸县城区
-https://hlslive1-bd-21.a.bdydns.com/livechina/mdjxxmhjyxj/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxmhjyxj/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsyg" tvg-name="云南｜弥勒月亮小镇" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/01/03/a5a18d3a421053350ed4fdba813e232d.jpg" group-title="景观直播",云南｜弥勒月亮小镇
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsyg/index.m3u8
@@ -115,7 +115,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/zsslsjjfsd/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/drs01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-wgw02" tvg-name="安徽｜卧云峰" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2021/01/18/2021011812383799914.jpg" group-title="景观直播",安徽｜卧云峰
-https://hlslive1-bd-21.a.bdydns.com/livechina/wgw02/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/wgw02/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsptgy" tvg-name="安徽｜飞来石" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2021/01/18/2021011812390748295.jpg" group-title="景观直播",安徽｜飞来石
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsptgy/index.m3u8
@@ -211,7 +211,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hswlf/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcwglytylxs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylh04" tvg-name="重庆｜李子坝站" tvg-logo="https://p1.img.cctvpic.com/photoworkspace/2021/01/05/2021010517313552306.jpg" group-title="景观直播",重庆｜李子坝站
-https://hlslive1-bd-21.a.bdydns.com/livechina/ylh04/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/ylh04/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-taishan02" tvg-name="陕西｜乾陵景区" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2024/09/11/c1b0436c655929bf1a7d590320a959df.jpg" group-title="景观直播",陕西｜乾陵景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/taishan02/index.m3u8
@@ -306,6 +306,9 @@ https://live.metshop.top/huya/11342390
 #EXTINF:-1 tvg-id="movie-林正英经典电影" tvg-name="林正英-经典电影" group-title="影视",林正英-经典电影
 https://lunbo.ottiptv.cc/yy/34229877
 
+#EXTINF:-1 tvg-id="movie-林正英僵尸片电影播放中" tvg-name="林正英僵尸片电影播放中." group-title="影视",林正英僵尸片电影播放中.
+https://lunbo.ottiptv.cc/yy/1454088622
+
 #EXTINF:-1 tvg-id="movie-林正英电影" tvg-name="林正英电影" group-title="影视",林正英电影
 https://live.metshop.top/huya/11342421
 
@@ -335,6 +338,9 @@ https://lunbo.ottiptv.cc/yy/1354936234
 
 #EXTINF:-1 tvg-id="movie-甄子丹电影" tvg-name="甄子丹电影" group-title="影视",甄子丹电影
 https://live.metshop.top/huya/11352935
+
+#EXTINF:-1 tvg-id="movie-电影" tvg-name="电影" group-title="影视",电影
+https://lunbo.ottiptv.cc/yy/37454459
 
 #EXTINF:-1 tvg-id="movie-电影丧尸片" tvg-name="电影丧尸片" group-title="影视",电影丧尸片
 http://live.metshop.top/huya/21059578?cdn=alicdn
@@ -402,9 +408,6 @@ https://lunbo.ottiptv.cc/yy/1382736823
 #EXTINF:-1 tvg-id="movie-精彩动作电影享不停" tvg-name="精彩动作电影享不停" group-title="影视",精彩动作电影享不停
 https://lunbo.ottiptv.cc/yy/1382736809
 
-#EXTINF:-1 tvg-id="movie-经典影视剧" tvg-name="经典影视剧" group-title="影视",经典影视剧
-https://lunbo.ottiptv.cc/yy/1353454489
-
 #EXTINF:-1 tvg-id="movie-罪犯电影" tvg-name="罪犯电影" group-title="影视",罪犯电影
 https://live.metshop.top/huya/11352962
 
@@ -441,9 +444,6 @@ https://live.metshop.top/huya/23734246
 #EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
 https://lunbo.ottiptv.cc/yy/33300793
 
-#EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
-https://lunbo.ottiptv.cc/yy/1354282410
-
 #EXTINF:-1 tvg-id="drama-刑事侦缉档案" tvg-name="刑事侦缉档案" group-title="电视剧轮播",刑事侦缉档案
 https://live.metshop.top/huya/29465856
 
@@ -470,6 +470,9 @@ https://lunbo.ottiptv.cc/yy/1382749900
 
 #EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
 https://live.metshop.top/huya/29465849
+
+#EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
+https://lunbo.ottiptv.cc/yy/1353426319
 
 #EXTINF:-1 tvg-id="drama-射雕英雄传" tvg-name="射雕英雄传" group-title="电视剧轮播",射雕英雄传
 https://live.metshop.top/huya/23824164
