@@ -73,7 +73,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/pshdxg01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylxs12" tvg-name="云南｜保山板桥镇青龙街" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2024/01/03/b3a665d65211384538e8ed3b8779e1e4.jpg" group-title="景观直播",云南｜保山板桥镇青龙街
-https://hlslive1-bd-21.a.bdydns.com/livechina/ylxs12/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/ylxs12/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-dhyyqsm" tvg-name="云南｜勐焕大金塔" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2024/01/03/348520e0de7227ca107d71213283e7d0.jpg" group-title="景观直播",云南｜勐焕大金塔
 https://hlslive1-txy-21.live.cntv.cn/livechina/dhyyqsm/index.m3u8
@@ -154,7 +154,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/gllj01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkts03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjwzbblh" tvg-name="河北｜老龙头景区" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2025/03/26/f062502a0afd6175f6ac4ef9c1fab09a.jpg" group-title="景观直播",河北｜老龙头景区
-https://hlslive1-bd-21.a.bdydns.com/livechina/zjwzbblh/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzbblh/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjwzblt" tvg-name="河北｜金梦海湾" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/26/710c31e2d0ffdb9c7d62653f206c58aa.jpg" group-title="景观直播",河北｜金梦海湾
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzblt/index.m3u8
@@ -220,7 +220,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan02/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-nss01" tvg-name="陕西｜阎良关山石川河风景区" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2023/11/22/2023112213302942727.jpg" group-title="景观直播",陕西｜阎良关山石川河风景区
-https://hlslive1-bd-21.a.bdydns.com/livechina/nss01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/nss01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs01" tvg-name="陕西｜陕西西安大雁塔" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2022/04/13/2022041316100824688.jpg" group-title="景观直播",陕西｜陕西西安大雁塔
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs01/index.m3u8
@@ -233,6 +233,9 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs05" tvg-name="黑龙江｜嘟噜河省级自然保护区视角2" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2026/05/11/a18b9996b3b94359c5ed378018ccb28b.jpg" group-title="景观直播",黑龙江｜嘟噜河省级自然保护区视角2
 https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs05/index.m3u8
+
+#EXTINF:-1 tvg-id="livechina-hkts09" tvg-name="黑龙江｜霁虹桥" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2023/03/22/93d6a111b197d22dfe9ac7b86296a7d8.jpg" group-title="景观直播",黑龙江｜霁虹桥
+https://hlslive1-txy-21.live.cntv.cn/livechina/hkts09/index.m3u8
 
 #EXTINF:-1 tvg-id="movie-1930年代经典电影" tvg-name="1930年代经典电影" group-title="影视",1930年代经典电影
 https://lunbo.ottiptv.cc/yy/1356363815
