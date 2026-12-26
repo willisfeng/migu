@@ -172,7 +172,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hlzycc/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/pts01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcmys" tvg-name="河南｜鲁山县画眉谷景区" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/11/17/c45144da7c5badf415240bbcc2ed5a6d.jpg" group-title="景观直播",河南｜鲁山县画眉谷景区
-https://hlslive1-bd-21.a.bdydns.com/livechina/xjtcmys/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcmys/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-djd01" tvg-name="浙江｜东极岛" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2023/03/15/874f47f81f14d8f7693428b697067fc2.jpg" group-title="景观直播",浙江｜东极岛
 https://hlslive1-txy-21.live.cntv.cn/livechina/djd01/index.m3u8
@@ -208,7 +208,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcdsc/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hswlf/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ljgcwglytylxs" tvg-name="重庆｜巫山长江画卷" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2022/09/22/2022092214285875577.jpg" group-title="景观直播",重庆｜巫山长江画卷
-https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcwglytylxs/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/ljgcwglytylxs/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ylh04" tvg-name="重庆｜李子坝站" tvg-logo="https://p1.img.cctvpic.com/photoworkspace/2021/01/05/2021010517313552306.jpg" group-title="景观直播",重庆｜李子坝站
 https://hlslive1-txy-21.live.cntv.cn/livechina/ylh04/index.m3u8
@@ -469,10 +469,16 @@ https://live.metshop.top/huya/23865161
 https://live.metshop.top/huya/29465853
 
 #EXTINF:-1 tvg-id="drama-寻秦记" tvg-name="寻秦记" group-title="电视剧轮播",寻秦记
-https://live.metshop.top/huya/30080146
+https://live.metshop.top/huya/29465848
 
 #EXTINF:-1 tvg-id="drama-寻秦记穿越剧经典" tvg-name="寻秦记-穿越剧经典" group-title="电视剧轮播",寻秦记-穿越剧经典
 https://lunbo.ottiptv.cc/yy/1382749900
+
+#EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
+https://live.metshop.top/huya/29465849
+
+#EXTINF:-1 tvg-id="drama-射雕英雄传" tvg-name="射雕英雄传" group-title="电视剧轮播",射雕英雄传
+https://live.metshop.top/huya/23824164
 
 #EXTINF:-1 tvg-id="drama-扫黄先锋" tvg-name="扫黄先锋" group-title="电视剧轮播",扫黄先锋
 https://live.metshop.top/huya/29465855
