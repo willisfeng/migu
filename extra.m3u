@@ -109,7 +109,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hsxksqj/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zh03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zsslsjjfsd" tvg-name="四川｜安顺廊桥" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/28/6f92d4de2ab227d2fc31f02e0b8553ed.jpg" group-title="景观直播",四川｜安顺廊桥
-https://hlslive1-bd-21.a.bdydns.com/livechina/zsslsjjfsd/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/zsslsjjfsd/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-drs01" tvg-name="安徽｜光明顶" tvg-logo="https://p3.img.cctvpic.com/photoworkspace/2021/01/18/2021011812391362607.jpg" group-title="景观直播",安徽｜光明顶
 https://hlslive1-txy-21.live.cntv.cn/livechina/drs01/index.m3u8
@@ -133,7 +133,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/taishan05/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hspyt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xwh01" tvg-name="江苏｜玄武湖景区" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/03/16/f960a73f007eefa6a64e810a6a625a5c.jpg" group-title="景观直播",江苏｜玄武湖景区
-https://hlslive1-bd-21.a.bdydns.com/livechina/xwh01/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/xwh01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjjsrsm" tvg-name="河北｜京娘湖 视角1" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/03/20/cfcfb61c907fa1077e4092985c9615c7.jpg" group-title="景观直播",河北｜京娘湖 视角1
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjjsrsm/index.m3u8
@@ -467,12 +467,6 @@ https://live.metshop.top/huya/30080146
 
 #EXTINF:-1 tvg-id="drama-寻秦记穿越剧经典" tvg-name="寻秦记-穿越剧经典" group-title="电视剧轮播",寻秦记-穿越剧经典
 https://lunbo.ottiptv.cc/yy/1382749900
-
-#EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
-https://live.metshop.top/huya/29465849
-
-#EXTINF:-1 tvg-id="drama-射雕英雄传" tvg-name="射雕英雄传" group-title="电视剧轮播",射雕英雄传
-https://live.metshop.top/huya/23824164
 
 #EXTINF:-1 tvg-id="drama-扫黄先锋" tvg-name="扫黄先锋" group-title="电视剧轮播",扫黄先锋
 https://live.metshop.top/huya/29465855
