@@ -76,7 +76,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/tyhjtys/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/ylxs12/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-dhyyqsm" tvg-name="云南｜勐焕大金塔" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2024/01/03/348520e0de7227ca107d71213283e7d0.jpg" group-title="景观直播",云南｜勐焕大金塔
-https://hlslive1-bd-21.a.bdydns.com/livechina/dhyyqsm/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/dhyyqsm/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-fcw03" tvg-name="云南｜千年古寨曼丢" tvg-logo="https://p5.img.cctvpic.com/photoworkspace/2023/12/20/2023122015581249678.jpg" group-title="景观直播",云南｜千年古寨曼丢
 https://hlslive1-txy-21.live.cntv.cn/livechina/fcw03/index.m3u8
@@ -341,6 +341,9 @@ https://lunbo.ottiptv.cc/yy/1354936234
 
 #EXTINF:-1 tvg-id="movie-甄子丹电影" tvg-name="甄子丹电影" group-title="影视",甄子丹电影
 https://live.metshop.top/huya/11352935
+
+#EXTINF:-1 tvg-id="movie-电影" tvg-name="电影" group-title="影视",电影
+https://lunbo.ottiptv.cc/yy/37454459
 
 #EXTINF:-1 tvg-id="movie-电影丧尸片" tvg-name="电影丧尸片" group-title="影视",电影丧尸片
 http://live.metshop.top/huya/21059578?cdn=alicdn
