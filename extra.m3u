@@ -187,7 +187,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hkts02/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslstpt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-lsdfgfl" tvg-name="甘肃｜漳县贵清山植物园" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/04/30/ca3c90b914631ade5c1a81cfc5b49fcf.jpg" group-title="景观直播",甘肃｜漳县贵清山植物园
-https://hlslive1-bd-21.a.bdydns.com/livechina/lsdfgfl/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/lsdfgfl/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-wysynf" tvg-name="福建｜武夷山玉女峰" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2023/03/16/eb0f2e3c84802be6c0305b19d93b841f.jpg" group-title="景观直播",福建｜武夷山玉女峰
 https://hlslive1-txy-21.live.cntv.cn/livechina/wysynf/index.m3u8
@@ -223,7 +223,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/blg03/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/nss01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkylxs01" tvg-name="陕西｜陕西西安大雁塔" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2022/04/13/2022041316100824688.jpg" group-title="景观直播",陕西｜陕西西安大雁塔
-https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hkylxs01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-mdjxxdsb" tvg-name="青海｜仙米国家森林公园" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/27/87dde59706b8a974b5f2797439546f56.jpg" group-title="景观直播",青海｜仙米国家森林公园
 https://hlslive1-txy-21.live.cntv.cn/livechina/mdjxxdsb/index.m3u8
@@ -410,6 +410,9 @@ https://lunbo.ottiptv.cc/yy/1382736823
 
 #EXTINF:-1 tvg-id="movie-精彩动作电影享不停" tvg-name="精彩动作电影享不停" group-title="影视",精彩动作电影享不停
 https://lunbo.ottiptv.cc/yy/1382736809
+
+#EXTINF:-1 tvg-id="movie-经典影视剧" tvg-name="经典影视剧" group-title="影视",经典影视剧
+https://lunbo.ottiptv.cc/yy/1353454489
 
 #EXTINF:-1 tvg-id="movie-罪犯电影" tvg-name="罪犯电影" group-title="影视",罪犯电影
 https://live.metshop.top/huya/11352962
