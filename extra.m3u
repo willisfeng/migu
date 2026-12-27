@@ -7,7 +7,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao01_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao02" tvg-name="成都·成年园B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·成年园B
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao02_2td.m3u8
+https://gcwbndtxy.liveplay.myqcloud.com/gcwbnd/xiongmao02_2_td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao03" tvg-name="成都·六号别墅A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·六号别墅A
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao03_2/index.m3u8
@@ -28,7 +28,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao07_2td.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao08_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao09" tvg-name="成都·一号别墅A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·一号别墅A
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao09_2td.m3u8
+https://gcwbndtxy.liveplay.myqcloud.com/gcwbnd/xiongmao09_2_td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao10" tvg-name="成都·一号别墅B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·一号别墅B
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao10_2td.m3u8
@@ -151,13 +151,10 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hssxf/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/gllj01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkts03" tvg-name="河北｜河北承德金山岭长城" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/31/b87252e04c80a46836116c24c939bc40.png" group-title="景观直播",河北｜河北承德金山岭长城
-https://hlslive1-bd-21.a.bdydns.com/livechina/hkts03/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hkts03/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zjwzbblh" tvg-name="河北｜老龙头景区" tvg-logo="https://p2.img.cctvpic.com/scene/live/pic/2025/03/26/f062502a0afd6175f6ac4ef9c1fab09a.jpg" group-title="景观直播",河北｜老龙头景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzbblh/index.m3u8
-
-#EXTINF:-1 tvg-id="livechina-zjwzblt" tvg-name="河北｜金梦海湾" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2025/03/26/710c31e2d0ffdb9c7d62653f206c58aa.jpg" group-title="景观直播",河北｜金梦海湾
-https://hlslive1-txy-21.live.cntv.cn/livechina/zjwzblt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hgsspzxdpb" tvg-name="河南｜永城市日月湖景区" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/11/17/a87697082b1e8bdcbee61f477de231bf.jpg" group-title="景观直播",河南｜永城市日月湖景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/hgsspzxdpb/index.m3u8
@@ -169,7 +166,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcdgs/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/hlzycc/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-pts01" tvg-name="河南｜红石峡" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2024/06/06/0c3a37791a22a1a592c674afdf44abca.jpg" group-title="景观直播",河南｜红石峡
-https://hlslive1-txy-21.live.cntv.cn/livechina/pts01/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/pts01/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-xjtcmys" tvg-name="河南｜鲁山县画眉谷景区" tvg-logo="https://p5.img.cctvpic.com/scene/live/pic/2023/11/17/c45144da7c5badf415240bbcc2ed5a6d.jpg" group-title="景观直播",河南｜鲁山县画眉谷景区
 https://hlslive1-txy-21.live.cntv.cn/livechina/xjtcmys/index.m3u8
@@ -181,10 +178,10 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/djd01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/emsyh/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hkts02" tvg-name="湖南｜崀山八角寨" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2024/07/17/1aa480b19cc07424fe66c034a5e239c7.jpg" group-title="景观直播",湖南｜崀山八角寨
-https://hlslive1-txy-21.live.cntv.cn/livechina/hkts02/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hkts02/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-zsslstpt" tvg-name="湖南｜田汉文化园" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2024/02/04/275f9861faf24801d14e0b71a84b5384.jpg" group-title="景观直播",湖南｜田汉文化园
-https://hlslive1-bd-21.a.bdydns.com/livechina/zsslstpt/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/zsslstpt/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-lsdfgfl" tvg-name="甘肃｜漳县贵清山植物园" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2025/04/30/ca3c90b914631ade5c1a81cfc5b49fcf.jpg" group-title="景观直播",甘肃｜漳县贵清山植物园
 https://hlslive1-txy-21.live.cntv.cn/livechina/lsdfgfl/index.m3u8
