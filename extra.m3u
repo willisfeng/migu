@@ -105,6 +105,9 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/hkylxs03/index.m3u8
 #EXTINF:-1 tvg-id="livechina-hsxksqj" tvg-name="吉林｜朱雀云顶远眺" tvg-logo="https://p3.img.cctvpic.com/scene/live/pic/2025/01/08/1bcb106b032729c95ccb3dcba6652e73.jpg" group-title="景观直播",吉林｜朱雀云顶远眺
 https://hlslive1-txy-21.live.cntv.cn/livechina/hsxksqj/index.m3u8
 
+#EXTINF:-1 tvg-id="livechina-zh03" tvg-name="吉林｜松花江吉林市区段" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2023/09/27/2023092711222477866.jpg" group-title="景观直播",吉林｜松花江吉林市区段
+https://hlslive1-txy-21.live.cntv.cn/livechina/zh03/index.m3u8
+
 #EXTINF:-1 tvg-id="livechina-zsslsjjfsd" tvg-name="四川｜安顺廊桥" tvg-logo="https://p4.img.cctvpic.com/scene/live/pic/2023/03/28/6f92d4de2ab227d2fc31f02e0b8553ed.jpg" group-title="景观直播",四川｜安顺廊桥
 https://hlslive1-txy-21.live.cntv.cn/livechina/zsslsjjfsd/index.m3u8
 
@@ -115,7 +118,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/drs01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/wgw02/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hsptgy" tvg-name="安徽｜飞来石" tvg-logo="https://p2.img.cctvpic.com/photoworkspace/2021/01/18/2021011812390748295.jpg" group-title="景观直播",安徽｜飞来石
-https://hlslive1-bd-21.a.bdydns.com/livechina/hsptgy/index.m3u8
+https://hlslive1-txy-21.live.cntv.cn/livechina/hsptgy/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-jhs01" tvg-name="山东｜艾山天文台" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2023/04/12/26d4243293b2b69c96d9c3e5e1e37560.jpg" group-title="景观直播",山东｜艾山天文台
 https://hlslive1-txy-21.live.cntv.cn/livechina/jhs01/index.m3u8
@@ -202,7 +205,7 @@ https://hlslive1-txy-21.live.cntv.cn/livechina/ahhs01/index.m3u8
 https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcdsc/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-hswlf" tvg-name="重庆｜巫山长江大桥" tvg-logo="https://p1.img.cctvpic.com/scene/live/pic/2023/04/03/4bf41d783ed103dd1c2885beb4dd2720.jpg" group-title="景观直播",重庆｜巫山长江大桥
-https://hlslive1-txy-21.live.cntv.cn/livechina/hswlf/index.m3u8
+https://hlslive1-bd-21.a.bdydns.com/livechina/hswlf/index.m3u8
 
 #EXTINF:-1 tvg-id="livechina-ljgcwglytylxs" tvg-name="重庆｜巫山长江画卷" tvg-logo="https://p4.img.cctvpic.com/photoworkspace/2022/09/22/2022092214285875577.jpg" group-title="景观直播",重庆｜巫山长江画卷
 https://hlslive1-txy-21.live.cntv.cn/livechina/ljgcwglytylxs/index.m3u8
