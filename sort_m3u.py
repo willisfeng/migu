@@ -4,6 +4,7 @@ import re
 # ====================== 配置 ======================
 input_file = "mig.m3u"           # 你的原始文件
 extra_file = "extra.m3u"         # iPanda / 景观直播
+skyline_file = "skyline.m3u"     # SkylineWebcams 全球实景摄像头
 output_full = "migu.m3u"         # 完整排序文件（频道名不动）
 output_cctv = "cctv.migu.m3u"    # 只包含央视的文件（频道名简化）
 
@@ -22,7 +23,7 @@ GROUP_PRIORITY = {
     "央视": 0, "卫视": 1,
     "新闻": 2, "体育": 3, "影视": 4, "少儿": 5,
     "教育": 6, "纪实": 7, "财经": 8, "地方": 9,
-    "电视剧轮播": 10, "iPanda": 11, "景观直播": 12, "其它": 13,
+    "电视剧轮播": 10, "iPanda": 11, "景观直播": 12, "SkylineWebcams": 13, "其它": 14,
 }
 # =================================================
 
@@ -75,7 +76,7 @@ def get_group_priority_and_key(extinf):
     group_match = re.search(r'group-title="([^"]+)"', extinf)
     original_group = group_match.group(1).strip() if group_match else ""
 
-    if original_group in ("iPanda", "景观直播", "电视剧轮播"):
+    if original_group in ("iPanda", "景观直播", "电视剧轮播", "SkylineWebcams"):
         group = original_group
     elif "央视" in extinf or any(c in name.upper() for c in ["CCTV", "CGTN"]):
         group = "央视"
@@ -157,7 +158,7 @@ def simplify_cctv_name(extinf):
 
 
 def read_input():
-    """合并咪咕原始输出与 extra.m3u（iPanda / 景观直播）。"""
+    """合并咪咕原始输出、extra.m3u（iPanda / 景观直播）与 skyline.m3u。"""
     import os
     if os.path.exists(input_file):
         with open(input_file, "r", encoding="utf-8") as f:
@@ -169,15 +170,16 @@ def read_input():
     else:
         raise FileNotFoundError(f"{input_file} 和 {output_full} 都不存在")
 
-    if os.path.exists(extra_file):
-        with open(extra_file, "r", encoding="utf-8") as f:
-            extra = f.read()
-        extra_channels = parse_m3u(extra)
-        if extra_channels:
-            content += "\n" + "\n".join(
-                line for extinf, url in extra_channels for line in (extinf, url)
-            ) + "\n"
-        print(f"[提示] 已合并 {extra_file}，追加 {len(extra_channels)} 个频道")
+    for extra_path in (extra_file, skyline_file):
+        if os.path.exists(extra_path):
+            with open(extra_path, "r", encoding="utf-8") as f:
+                extra = f.read()
+            extra_channels = parse_m3u(extra)
+            if extra_channels:
+                content += "\n" + "\n".join(
+                    line for extinf, url in extra_channels for line in (extinf, url)
+                ) + "\n"
+            print(f"[提示] 已合并 {extra_path}，追加 {len(extra_channels)} 个频道")
     return content
 
 
