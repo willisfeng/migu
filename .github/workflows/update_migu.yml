@@ -10,7 +10,7 @@ on:
 # 防止定时任务与手动触发撞车互相覆盖 m3u
 concurrency:
   group: update-migu
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   main:
