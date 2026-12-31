@@ -22,7 +22,7 @@ https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao05_2/index.m3u8
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao06_2/index.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao07" tvg-name="成都·母子园A" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·母子园A
-https://gcwbndtxy.liveplay.myqcloud.com/gcwbnd/xiongmao07_2_td.m3u8
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao07_2td.m3u8
 
 #EXTINF:-1 tvg-id="ipanda-xiongmao08" tvg-name="成都·母子园B" tvg-logo="https://p2.img.cctvpic.com/photoAlbum/templet/common/TPTEjtwxdE0E0hk2XE4yFM3D230723/top_H5_logo.png" group-title="iPanda",成都·母子园B
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao08_2td.m3u8
@@ -255,9 +255,6 @@ https://lunbo.ottiptv.cc/yy/1459675153
 #EXTINF:-1 tvg-id="movie-古天乐电影" tvg-name="古天乐电影" group-title="影视",古天乐电影
 https://live.metshop.top/huya/29982675
 
-#EXTINF:-1 tvg-id="movie-史诗级科幻电影阿凡达" tvg-name="史诗级科幻电影-阿凡达" group-title="影视",史诗级科幻电影-阿凡达
-https://lunbo.ottiptv.cc/yy/1382735577
-
 #EXTINF:-1 tvg-id="movie-周星驰电影" tvg-name="周星驰电影" group-title="影视",周星驰电影
 https://live.metshop.top/huya/11342412
 
@@ -266,9 +263,6 @@ https://lunbo.ottiptv.cc/yy/1382736858
 
 #EXTINF:-1 tvg-id="movie-国产大片电影" tvg-name="国产大片电影" group-title="影视",国产大片电影
 https://lunbo.ottiptv.cc/yy/1354926655
-
-#EXTINF:-1 tvg-id="movie-国产电影就是闹着玩的" tvg-name="国产电影-就是闹着玩的" group-title="影视",国产电影-就是闹着玩的
-https://lunbo.ottiptv.cc/yy/1354931503
 
 #EXTINF:-1 tvg-id="movie-夏洛特烦恼国内电影喜剧" tvg-name="夏洛特烦恼-国内电影-喜剧" group-title="影视",夏洛特烦恼-国内电影-喜剧
 https://lunbo.ottiptv.cc/yy/1354936201
@@ -439,6 +433,9 @@ https://lunbo.ottiptv.cc/yy/1354930932
 https://live.metshop.top/huya/23734246
 
 #EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
+https://lunbo.ottiptv.cc/yy/33300793
+
+#EXTINF:-1 tvg-id="drama-倚天屠龙记" tvg-name="倚天屠龙记" group-title="电视剧轮播",倚天屠龙记
 https://lunbo.ottiptv.cc/yy/1354282410
 
 #EXTINF:-1 tvg-id="drama-刑事侦缉档案" tvg-name="刑事侦缉档案" group-title="电视剧轮播",刑事侦缉档案
@@ -485,9 +482,6 @@ https://live.metshop.top/huya/29465854
 
 #EXTINF:-1 tvg-id="drama-法政先锋" tvg-name="法政先锋" group-title="电视剧轮播",法政先锋
 https://live.metshop.top/huya/23863804
-
-#EXTINF:-1 tvg-id="drama-法证先锋" tvg-name="法证先锋" group-title="电视剧轮播",法证先锋
-https://lunbo.ottiptv.cc/yy/1354930939
 
 #EXTINF:-1 tvg-id="drama-洗冤录" tvg-name="洗冤录" group-title="电视剧轮播",洗冤录
 https://live.metshop.top/huya/29465851
