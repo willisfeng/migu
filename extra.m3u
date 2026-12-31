@@ -243,11 +243,17 @@ https://lunbo.ottiptv.cc/yy/1356363815
 #EXTINF:-1 tvg-id="movie-一代经典电影我很快乐" tvg-name="一代经典电影，我很快乐" group-title="影视",一代经典电影，我很快乐
 https://lunbo.ottiptv.cc/yy/1354932420
 
+#EXTINF:-1 tvg-id="movie-刘德华电影" tvg-name="刘德华电影" group-title="影视",刘德华电影
+https://live.metshop.top/huya/11342424
+
 #EXTINF:-1 tvg-id="movie-功夫电影" tvg-name="功夫电影" group-title="影视",功夫电影
 https://live.metshop.top/huya/11352941
 
 #EXTINF:-1 tvg-id="movie-动漫火影疾风传" tvg-name="动漫《火影疾风传》" group-title="影视",动漫《火影疾风传》
 https://lunbo.ottiptv.cc/yy/1459675153
+
+#EXTINF:-1 tvg-id="movie-古天乐电影" tvg-name="古天乐电影" group-title="影视",古天乐电影
+https://live.metshop.top/huya/29982675
 
 #EXTINF:-1 tvg-id="movie-史诗级科幻电影阿凡达" tvg-name="史诗级科幻电影-阿凡达" group-title="影视",史诗级科幻电影-阿凡达
 https://lunbo.ottiptv.cc/yy/1382735577
@@ -291,9 +297,6 @@ https://lunbo.ottiptv.cc/yy/24066336
 #EXTINF:-1 tvg-id="movie-成龙电影" tvg-name="成龙电影" group-title="影视",成龙电影
 https://live.metshop.top/huya/11342386
 
-#EXTINF:-1 tvg-id="movie-战争电影" tvg-name="战争电影" group-title="影视",战争电影
-https://live.metshop.top/huya/21059574
-
 #EXTINF:-1 tvg-id="movie-末日系列外国电影合集" tvg-name="末日系列-外国电影合集" group-title="影视",末日系列-外国电影合集
 https://lunbo.ottiptv.cc/yy/1354889019
 
@@ -305,6 +308,9 @@ https://lunbo.ottiptv.cc/yy/34229877
 
 #EXTINF:-1 tvg-id="movie-林正英僵尸片电影播放中" tvg-name="林正英僵尸片电影播放中." group-title="影视",林正英僵尸片电影播放中.
 https://lunbo.ottiptv.cc/yy/1454088622
+
+#EXTINF:-1 tvg-id="movie-林正英电影" tvg-name="林正英电影" group-title="影视",林正英电影
+https://live.metshop.top/huya/11342421
 
 #EXTINF:-1 tvg-id="movie-枪战电影" tvg-name="枪战电影" group-title="影视",枪战电影
 https://live.metshop.top/huya/21059579
@@ -342,17 +348,20 @@ http://live.metshop.top/huya/21059578?cdn=alicdn
 #EXTINF:-1 tvg-id="movie-电影八点档" tvg-name="电影八点档" group-title="影视",电影八点档
 http://live.metshop.top/huya/880261?cdn=alicdn
 
-#EXTINF:-1 tvg-id="movie-电影刘德华" tvg-name="电影刘德华" group-title="影视",电影刘德华
-http://live.metshop.top/huya/11342424?cdn=alicdn
-
 #EXTINF:-1 tvg-id="movie-电影动作电影" tvg-name="电影动作电影" group-title="影视",电影动作电影
 http://live.metshop.top/huya/11602077?cdn=alicdn
+
+#EXTINF:-1 tvg-id="movie-电影周星星" tvg-name="电影周星星" group-title="影视",电影周星星
+http://live.metshop.top/huya/11336587?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影喜剧专场" tvg-name="电影喜剧专场" group-title="影视",电影喜剧专场
 http://live.metshop.top/huya/11602044?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影嫣然影厅" tvg-name="电影嫣然影厅" group-title="影视",电影嫣然影厅
 http://live.metshop.top/huya/11601977?cdn=alicdn
+
+#EXTINF:-1 tvg-id="movie-电影战争片" tvg-name="电影战争片" group-title="影视",电影战争片
+http://live.metshop.top/huya/21059574?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影搞笑喜剧" tvg-name="电影搞笑喜剧" group-title="影视",电影搞笑喜剧
 http://live.metshop.top/huya/11342423?cdn=alicdn
@@ -369,8 +378,14 @@ https://lunbo.ottiptv.cc/yy/1382736871
 #EXTINF:-1 tvg-id="movie-电影蜘蛛侠" tvg-name="电影蜘蛛侠" group-title="影视",电影蜘蛛侠
 http://live.metshop.top/huya/21059599?cdn=alicdn
 
+#EXTINF:-1 tvg-id="movie-电影谍战" tvg-name="电影谍战" group-title="影视",电影谍战
+http://live.metshop.top/huya/21059585?cdn=alicdn
+
 #EXTINF:-1 tvg-id="movie-电影谍战片" tvg-name="电影谍战片" group-title="影视",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
+
+#EXTINF:-1 tvg-id="movie-电影贺岁" tvg-name="电影贺岁" group-title="影视",电影贺岁
+http://live.metshop.top/huya/11601971?cdn=alicdn
 
 #EXTINF:-1 tvg-id="movie-电影高分动作" tvg-name="电影高分动作" group-title="影视",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
@@ -401,9 +416,6 @@ https://live.metshop.top/huya/11352962
 
 #EXTINF:-1 tvg-id="movie-谍影重重五季全" tvg-name="谍影重重五季全" group-title="影视",谍影重重五季全
 https://lunbo.ottiptv.cc/yy/1382735570
-
-#EXTINF:-1 tvg-id="movie-谍战电影" tvg-name="谍战电影" group-title="影视",谍战电影
-https://live.metshop.top/huya/21059585
 
 #EXTINF:-1 tvg-id="movie-贺岁电影" tvg-name="贺岁电影" group-title="影视",贺岁电影
 https://live.metshop.top/huya/11601986
@@ -447,9 +459,6 @@ https://live.metshop.top/huya/29465850
 #EXTINF:-1 tvg-id="drama-大唐双龙传" tvg-name="大唐双龙传" group-title="电视剧轮播",大唐双龙传
 https://lunbo.ottiptv.cc/yy/1354930979
 
-#EXTINF:-1 tvg-id="drama-大时代" tvg-name="大时代" group-title="电视剧轮播",大时代
-https://live.metshop.top/huya/23865161
-
 #EXTINF:-1 tvg-id="drama-妙手仁心" tvg-name="妙手仁心" group-title="电视剧轮播",妙手仁心
 https://live.metshop.top/huya/29465853
 
@@ -460,7 +469,13 @@ https://live.metshop.top/huya/30080146
 https://lunbo.ottiptv.cc/yy/1382749900
 
 #EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
+https://live.metshop.top/huya/29465849
+
+#EXTINF:-1 tvg-id="drama-封神榜" tvg-name="封神榜" group-title="电视剧轮播",封神榜
 https://lunbo.ottiptv.cc/yy/1353426319
+
+#EXTINF:-1 tvg-id="drama-射雕英雄传" tvg-name="射雕英雄传" group-title="电视剧轮播",射雕英雄传
+https://live.metshop.top/huya/23824164
 
 #EXTINF:-1 tvg-id="drama-扫黄先锋" tvg-name="扫黄先锋" group-title="电视剧轮播",扫黄先锋
 https://live.metshop.top/huya/29465855
@@ -482,6 +497,9 @@ https://live.metshop.top/huya/29465851
 
 #EXTINF:-1 tvg-id="drama-笑看风云" tvg-name="笑看风云" group-title="电视剧轮播",笑看风云
 https://live.metshop.top/huya/29465858
+
+#EXTINF:-1 tvg-id="drama-西游记2" tvg-name="西游记2" group-title="电视剧轮播",西游记2
+https://live.metshop.top/huya/29465859
 
 #EXTINF:-1 tvg-id="drama-野蛮亲家" tvg-name="野蛮亲家" group-title="电视剧轮播",野蛮亲家
 https://live.metshop.top/huya/23863796
