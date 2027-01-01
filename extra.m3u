@@ -357,9 +357,6 @@ http://live.metshop.top/huya/11336587?cdn=alicdn
 #EXTINF:-1 tvg-id="movie-电影喜剧专场" tvg-name="电影喜剧专场" group-title="影视",电影喜剧专场
 http://live.metshop.top/huya/11602044?cdn=alicdn
 
-#EXTINF:-1 tvg-id="movie-电影嫣然影厅" tvg-name="电影嫣然影厅" group-title="影视",电影嫣然影厅
-http://live.metshop.top/huya/11601977?cdn=alicdn
-
 #EXTINF:-1 tvg-id="movie-电影搞笑喜剧" tvg-name="电影搞笑喜剧" group-title="影视",电影搞笑喜剧
 http://live.metshop.top/huya/11342423?cdn=alicdn
 
@@ -417,14 +414,8 @@ https://lunbo.ottiptv.cc/yy/1382735570
 #EXTINF:-1 tvg-id="movie-贺岁电影" tvg-name="贺岁电影" group-title="影视",贺岁电影
 https://live.metshop.top/huya/11601986
 
-#EXTINF:-1 tvg-id="movie-超精彩系列动作电影" tvg-name="超精彩！系列动作电影" group-title="影视",超精彩！系列动作电影
-https://lunbo.ottiptv.cc/yy/1382745096
-
 #EXTINF:-1 tvg-id="movie-远去的飞鹰影视剧" tvg-name="远去的飞鹰-影视剧" group-title="影视",远去的飞鹰-影视剧
 https://lunbo.ottiptv.cc/yy/1354930912
-
-#EXTINF:-1 tvg-id="movie-野山鹰影视剧" tvg-name="野山鹰-影视剧" group-title="影视",野山鹰-影视剧
-https://lunbo.ottiptv.cc/yy/1354932395
 
 #EXTINF:-1 tvg-id="movie-黄渤电影" tvg-name="黄渤电影" group-title="影视",黄渤电影
 https://live.metshop.top/huya/11352876
@@ -489,9 +480,6 @@ https://live.metshop.top/huya/29465854
 #EXTINF:-1 tvg-id="drama-法政先锋" tvg-name="法政先锋" group-title="电视剧轮播",法政先锋
 https://live.metshop.top/huya/23863804
 
-#EXTINF:-1 tvg-id="drama-法证先锋" tvg-name="法证先锋" group-title="电视剧轮播",法证先锋
-https://lunbo.ottiptv.cc/yy/1354930939
-
 #EXTINF:-1 tvg-id="drama-洗冤录" tvg-name="洗冤录" group-title="电视剧轮播",洗冤录
 https://live.metshop.top/huya/29465851
 
@@ -518,6 +506,3 @@ https://live.metshop.top/huya/29465857
 
 #EXTINF:-1 tvg-id="drama-鹿鼎记" tvg-name="鹿鼎记" group-title="电视剧轮播",鹿鼎记
 https://live.metshop.top/huya/23650774
-
-#EXTINF:-1 tvg-id="drama-鹿鼎记周星驰版" tvg-name="鹿鼎记-周星驰版" group-title="电视剧轮播",鹿鼎记-周星驰版
-https://lunbo.ottiptv.cc/yy/1354658049
